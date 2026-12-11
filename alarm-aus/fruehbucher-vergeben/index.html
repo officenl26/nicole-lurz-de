@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#0F1A14">
+<title>Frühbucherplätze vergeben · Alarm aus · Nicole Lurz</title>
+<link rel="icon" href="../../favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="../../favicon-180.png">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../premium.css">
+<style>
+  /* Seite für den Fall, dass die 5 Frühbucherplätze (999 €) in ThriveCart vergeben sind.
+     ThriveCart leitet bei erreichtem Verkaufslimit hierher weiter. Die Gruppe ist dann nicht voll.
+     Text von Nicole am 11.12.2026 freigegeben. Formular vorerst raus (Nicole, 11.12.2026), nur WhatsApp und Mail. Version mit Brevo-Formular als Vorlage im Scratchpad gesichert. */
+  :root{--wald:#0F1A14;--dunkel:#1F2D24;--oliv:#3D5A2E;--salbei:#7AA890;--hell:#A8BAB0;--weiss:#E8F0E8;--marine:#1B4C93;--marine2:#2560B5;--wasser:#7FB5C9;--wasser2:#4E8FA8}
+  body{background:var(--weiss);color:var(--dunkel);font-family:'Inter',sans-serif}
+  .grain,.cursor{display:none!important}
+  .nav.nav-danke{transform:none;background:rgba(15,26,20,.92);backdrop-filter:blur(8px);border-bottom:1px solid rgba(168,186,176,.15)}
+  .nav-danke .nav-inner{justify-content:center}
+  .nav-danke .lf{color:var(--weiss)} .nav-danke .ll{color:var(--salbei)}
+  .w{max-width:1000px;margin:0 auto;padding:0 1.5rem}
+  .kicker{font-size:.74rem;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--salbei);margin-bottom:1rem}
+
+  .hero .wm{display:inline-flex;align-items:center;gap:.35em;font-family:'Spectral',serif;font-weight:500;line-height:1;margin:0 0 1.2rem;color:var(--wasser);font-size:clamp(2.2rem,5vw,3.2rem)}
+  .hero .wm .wm-b{font-style:italic;font-weight:600}
+  .hero .wm .wm-l{width:2.1em;height:.7em;flex:none;color:var(--wasser2)}
+
+  .hero{background:radial-gradient(ellipse at 80% 0%,rgba(27,76,147,.35),transparent 60%),var(--wald);color:var(--weiss);padding:7.5rem 0 4.5rem}
+  .hero-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:3rem;align-items:center}
+  .hero h1{font-family:'Spectral',serif;font-weight:500;font-size:clamp(2rem,4.6vw,3.1rem);line-height:1.12;color:#fff;margin-bottom:1.4rem}
+  .hero p{font-size:clamp(1.02rem,2vw,1.15rem);line-height:1.75;color:var(--weiss);margin-bottom:1.1rem;max-width:36rem}
+  .hero img{width:100%;max-width:320px;aspect-ratio:3/4;object-fit:cover;object-position:center 20%;border-radius:20px;justify-self:center;box-shadow:0 40px 80px -40px rgba(0,0,0,.8)}
+  .fakten{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.4rem}
+  .fakten span{font-size:.88rem;border:1px solid rgba(127,181,201,.45);color:var(--weiss);border-radius:999px;padding:.45rem .9rem}
+
+  .su{padding:4rem 0 5rem}
+  .fc{max-width:580px;margin:0 auto;background:#fff;border-radius:22px;padding:2.4rem 2.2rem 2rem;border-top:5px solid var(--marine);box-shadow:0 40px 70px -45px rgba(15,26,20,.55)}
+  .fc h2{font-family:'Spectral',serif;font-weight:500;font-size:clamp(1.45rem,3vw,1.85rem);color:var(--wald);margin-bottom:.4rem}
+  .fc .fl{color:var(--oliv);margin-bottom:1.5rem;font-size:.98rem;line-height:1.6}
+  .wl-form{display:flex;flex-direction:column;gap:1rem}
+  .wl-form .form__label-row{display:flex;flex-direction:column;gap:.45rem}
+  .wl-form label{font-size:.76rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--oliv)}
+  .wl-form label small{text-transform:none;letter-spacing:0;font-weight:400;font-size:.85rem}
+  .wl-form input[type=text],.wl-form input[type=email],.wl-form input[type=tel]{font-family:'Inter',sans-serif;font-size:1rem;color:var(--wald);background:var(--weiss);border:2px solid transparent;border-radius:12px;padding:.9rem 1rem;width:100%;min-height:50px}
+  .wl-form input:focus{outline:none;border-color:var(--marine)}
+  .wl-form label.ok{text-transform:none;letter-spacing:0;font-weight:400;font-size:.9rem;color:var(--dunkel)}
+  .ok{display:flex;gap:.7rem;align-items:flex-start;font-size:.9rem;line-height:1.55;color:var(--dunkel)}
+  .ok input{width:20px;height:20px;margin-top:.15rem;accent-color:var(--marine);flex:none}
+  .wl-form .entry__error{display:block;font-size:.85rem;color:#8a2d2d;margin-top:.3rem}
+  .wl-form .entry__error:empty{display:none}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:.6rem;font-family:'Inter',sans-serif;font-size:1rem;font-weight:600;text-decoration:none;border:0;border-radius:999px;padding:1.05rem 1.9rem;min-height:52px;cursor:pointer;width:100%;transition:box-shadow .2s,transform .2s}
+  .btn-m{background:var(--marine);color:#fff}
+  .btn-m:hover{box-shadow:0 14px 28px -12px rgba(27,76,147,.8);transform:translateY(-1px)}
+  .btn-wa{background:transparent;color:var(--wald);box-shadow:inset 0 0 0 2px var(--wald);margin-top:.9rem}
+  .btn-wa:hover{background:var(--wald);color:#fff}
+  .btn:focus-visible{outline:3px solid var(--marine);outline-offset:3px}
+  .oder{text-align:center;font-size:.92rem;color:var(--oliv);margin:1.3rem 0 0}
+  .oder a{color:var(--marine)}
+  .fine{font-size:.82rem;line-height:1.6;color:var(--oliv);margin-top:1.2rem}
+  .fine a{color:var(--marine)}
+  .sib-form-message-panel{display:none}
+  .wl-msg{border-radius:12px;padding:.95rem 1.05rem;margin-bottom:1rem}
+  .wl-msg--ok{background:#EDF1F6;color:var(--wald);font-weight:600;border-left:4px solid var(--marine)}
+  .wl-msg--err{background:var(--weiss);color:var(--wald)}
+  .input--hidden{position:absolute!important;left:-9999px!important;width:1px;height:1px;opacity:0}
+  .footer{background:var(--wald)}
+  .footer .footer-copy,.footer .footer-copy a{color:var(--hell)!important;opacity:1!important}
+
+  @media (max-width:860px){
+    .hero{padding:6.5rem 0 3.5rem}
+    .hero-grid{grid-template-columns:1fr;gap:2.2rem}
+    .hero img{max-width:220px;order:-1}
+  }
+  @media (max-width:480px){.w{padding:0 1.1rem}.fc{padding:2rem 1.3rem}}
+</style>
+<script defer src="/js/nl-consent.js"></script>
+</head>
+<body>
+<header class="nav nav-danke"><div class="nav-inner"><a href="/" class="nav-logo"><span class="lf">Nicole</span><span class="ll">Lurz</span></a></div></header>
+<main>
+  <section class="hero"><div class="w hero-grid">
+    <div>
+      <p class="wm" aria-label="Alarm aus"><span class="wm-a">Alarm</span><svg class="wm-l" viewBox="0 0 120 40" aria-hidden="true"><path d="M2 22 L14 22 L19 6 L25 36 L31 4 L37 34 L43 14 L49 26 L55 20" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" opacity=".55"/><path d="M55 20 C68 12 78 12 90 20 S108 28 118 20" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round"/></svg><span class="wm-b">aus</span></p>
+      <p class="kicker">Frühbucherplätze</p>
+      <h1>Die fünf Frühbucherplätze sind vergeben.</h1>
+      <p>Fünf Frauen waren schneller als du. Draußen bist du deshalb aber noch lange nicht, denn wir sind in der Gruppe bis zu zehn Frauen und starten am Donnerstag, 18.&nbsp;Februar 2027.</p>
+      <p>Den Frühbucherpreis mache ich nicht noch mal auf, das wäre den fünf gegenüber nicht fair. Schreib mir auf WhatsApp, dann melde ich mich persönlich bei dir, spätestens am nächsten Tag. Wir klären deine offenen Fragen und wie du deinen Platz bekommst, bevor ich im Januar die übrigen Plätze für alle öffne.</p>
+      <div class="fakten"><span>Start Do 18.02.2027</span><span>13 Wochen</span><span>höchstens 10 Frauen</span></div>
+    </div>
+    <img src="../../images/nicole-portrait-praxis.jpg" alt="Nicole Lurz in ihrer Praxis" width="1100" height="1466">
+  </div></section>
+
+  <section class="su" id="eintragen"><div class="w">
+    <div class="fc">
+      <h2>Ja, schreib mir, Nicole.</h2>
+      <p class="fl">Ein Klick und deine Nachricht an mich ist schon vorbereitet. Ich antworte dir persönlich.</p>
+      <a class="btn btn-m" href="https://wa.me/491799383238?text=Hallo%20Nicole%2C%20die%20Fr%C3%BChbucherpl%C3%A4tze%20f%C3%BCr%20Alarm%20aus%20sind%20weg.%20Ich%20m%C3%B6chte%20trotzdem%20in%20die%20Gruppe." target="_blank" rel="noopener">Ja, ich will trotzdem in die Gruppe</a>
+      <p class="oder">Lieber per Mail? Dann schreib mir an <a href="mailto:hello@nicole-lurz.com?subject=Alarm%20aus">hello@nicole-lurz.com</a>.</p>
+      <p class="fine">Was mit deinen Daten passiert, steht in der <a href="/datenschutz">Datenschutzerklärung</a>.</p>
+    </div>
+  </div></section>
+</main>
+<footer class="footer" style="padding:2.5rem 0"><div class="container footer-inner"><p class="footer-copy">© 2026 Nicole Lurz · <a href="/impressum">Impressum</a> · <a href="/datenschutz">Datenschutz</a> · <a href="#" data-nl-consent-open>Cookie-Einstellungen</a></p></div></footer>
+</body>
+</html>
