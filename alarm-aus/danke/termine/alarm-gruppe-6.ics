@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicole Lurz//Alarm aus und Winter-Paket//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Alarm aus: Gruppen-Call 6 (letzter)
+BEGIN:VEVENT
+UID:alarm-gruppe-6@nicole-lurz.de
+DTSTAMP:20261211T120000Z
+DTSTART;TZID=Europe/Berlin:20270513T180000
+DTEND;TZID=Europe/Berlin:20270513T193000
+SUMMARY:Alarm aus: Gruppen-Call 6 (letzter)
+DESCRIPTION:Gruppen-Call 6 von 6\, 90 Minuten\, Ende des Programms. Online.
+LOCATION:Online
+END:VEVENT
+END:VCALENDAR

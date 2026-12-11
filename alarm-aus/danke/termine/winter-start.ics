@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicole Lurz//Alarm aus und Winter-Paket//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Winter-Paket: Gesundheit.machbar startet
+BEGIN:VEVENT
+UID:winter-start@nicole-lurz.de
+DTSTAMP:20261211T120000Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:Winter-Paket: Gesundheit.machbar startet
+DESCRIPTION:Die erste Mission von Gesundheit.machbar. Jeden Morgen ein Impuls von Nicole in der WhatsApp-Gruppe. Höchstens 15 Minuten am Tag.
+END:VEVENT
+END:VCALENDAR

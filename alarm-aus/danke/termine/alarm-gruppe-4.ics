@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicole Lurz//Alarm aus und Winter-Paket//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Alarm aus: Gruppen-Call 4
+BEGIN:VEVENT
+UID:alarm-gruppe-4@nicole-lurz.de
+DTSTAMP:20261211T120000Z
+DTSTART;TZID=Europe/Berlin:20270415T180000
+DTEND;TZID=Europe/Berlin:20270415T193000
+SUMMARY:Alarm aus: Gruppen-Call 4
+DESCRIPTION:Gruppen-Call 4 von 6\, 90 Minuten. Online.
+LOCATION:Online
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicole Lurz//Alarm aus und Winter-Paket//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Alarm aus: Bonus-Call „Vorsätze, die halten“
+BEGIN:VEVENT
+UID:alarm-bonus-vorsaetze@nicole-lurz.de
+DTSTAMP:20261211T120000Z
+DTSTART;TZID=Europe/Berlin:20270120T180000
+DTEND;TZID=Europe/Berlin:20270120T190000
+SUMMARY:Alarm aus: Bonus-Call „Vorsätze\, die halten“
+DESCRIPTION:Bonus-Call für Frauen\, die über die Warteliste bis 18.12. gebucht haben. Online. Zugangslink kommt per Mail.
+LOCATION:Online
+END:VEVENT
+END:VCALENDAR

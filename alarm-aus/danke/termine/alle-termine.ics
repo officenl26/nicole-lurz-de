@@ -1,0 +1,104 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicole Lurz//Alarm aus und Winter-Paket//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Alarm aus und Winter-Paket
+BEGIN:VEVENT
+UID:alarm-bonus-vorsaetze@nicole-lurz.de
+DTSTAMP:20261211T120000Z
+DTSTART;TZID=Europe/Berlin:20270120T180000
+DTEND;TZID=Europe/Berlin:20270120T190000
+SUMMARY:Alarm aus: Bonus-Call „Vorsätze\, die halten“
+DESCRIPTION:Bonus-Call für Frauen\, die über die Warteliste bis 18.12. gebucht haben. Online. Zugangslink kommt per Mail.
+LOCATION:Online
+END:VEVENT
+BEGIN:VEVENT
+UID:alarm-willkommen@nicole-lurz.de
+DTSTAMP:20261211T120000Z
+DTSTART;TZID=Europe/Berlin:20270218T180000
+DTEND;TZID=Europe/Berlin:20270218T190000
+SUMMARY:Alarm aus: Willkommens-Call
+DESCRIPTION:Willkommens-Call zum Start von Alarm aus. Online.
+LOCATION:Online
+END:VEVENT
+BEGIN:VEVENT
+UID:alarm-gruppe-1@nicole-lurz.de
+DTSTAMP:20261211T120000Z
+DTSTART;TZID=Europe/Berlin:20270304T180000
+DTEND;TZID=Europe/Berlin:20270304T193000
+SUMMARY:Alarm aus: Gruppen-Call 1
+DESCRIPTION:Gruppen-Call 1 von 6\, 90 Minuten. Online.
+LOCATION:Online
+END:VEVENT
+BEGIN:VEVENT
+UID:alarm-gruppe-2@nicole-lurz.de
+DTSTAMP:20261211T120000Z
+DTSTART;TZID=Europe/Berlin:20270318T180000
+DTEND;TZID=Europe/Berlin:20270318T193000
+SUMMARY:Alarm aus: Gruppen-Call 2
+DESCRIPTION:Gruppen-Call 2 von 6\, 90 Minuten. Online.
+LOCATION:Online
+END:VEVENT
+BEGIN:VEVENT
+UID:alarm-gruppe-3@nicole-lurz.de
+DTSTAMP:20261211T120000Z
+DTSTART;TZID=Europe/Berlin:20270401T180000
+DTEND;TZID=Europe/Berlin:20270401T193000
+SUMMARY:Alarm aus: Gruppen-Call 3
+DESCRIPTION:Gruppen-Call 3 von 6\, 90 Minuten. Online.
+LOCATION:Online
+END:VEVENT
+BEGIN:VEVENT
+UID:alarm-gruppe-4@nicole-lurz.de
+DTSTAMP:20261211T120000Z
+DTSTART;TZID=Europe/Berlin:20270415T180000
+DTEND;TZID=Europe/Berlin:20270415T193000
+SUMMARY:Alarm aus: Gruppen-Call 4
+DESCRIPTION:Gruppen-Call 4 von 6\, 90 Minuten. Online.
+LOCATION:Online
+END:VEVENT
+BEGIN:VEVENT
+UID:alarm-gruppe-5@nicole-lurz.de
+DTSTAMP:20261211T120000Z
+DTSTART;TZID=Europe/Berlin:20270429T180000
+DTEND;TZID=Europe/Berlin:20270429T193000
+SUMMARY:Alarm aus: Gruppen-Call 5
+DESCRIPTION:Gruppen-Call 5 von 6\, 90 Minuten. Online.
+LOCATION:Online
+END:VEVENT
+BEGIN:VEVENT
+UID:alarm-gruppe-6@nicole-lurz.de
+DTSTAMP:20261211T120000Z
+DTSTART;TZID=Europe/Berlin:20270513T180000
+DTEND;TZID=Europe/Berlin:20270513T193000
+SUMMARY:Alarm aus: Gruppen-Call 6 (letzter)
+DESCRIPTION:Gruppen-Call 6 von 6\, 90 Minuten\, Ende des Programms. Online.
+LOCATION:Online
+END:VEVENT
+BEGIN:VEVENT
+UID:alarm-checkin@nicole-lurz.de
+DTSTAMP:20261211T120000Z
+DTSTART;TZID=Europe/Berlin:20270603T180000
+DTEND;TZID=Europe/Berlin:20270603T190000
+SUMMARY:Alarm aus: Check-in-Call
+DESCRIPTION:Check-in-Call drei Wochen nach Programmende. Online.
+LOCATION:Online
+END:VEVENT
+BEGIN:VEVENT
+UID:winter-start@nicole-lurz.de
+DTSTAMP:20261211T120000Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:Winter-Paket: Gesundheit.machbar startet
+DESCRIPTION:Die erste Mission von Gesundheit.machbar. Jeden Morgen ein Impuls von Nicole in der WhatsApp-Gruppe. Höchstens 15 Minuten am Tag.
+END:VEVENT
+BEGIN:VEVENT
+UID:winter-ende@nicole-lurz.de
+DTSTAMP:20261211T120000Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Winter-Paket: letzte Mission Gesundheit.machbar
+DESCRIPTION:Die zehnte Mission von Gesundheit.machbar. Die WhatsApp-Gruppe endet mit diesem Tag.
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicole Lurz//Alarm aus und Winter-Paket//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Alarm aus: Willkommens-Call
+BEGIN:VEVENT
+UID:alarm-willkommen@nicole-lurz.de
+DTSTAMP:20261211T120000Z
+DTSTART;TZID=Europe/Berlin:20270218T180000
+DTEND;TZID=Europe/Berlin:20270218T190000
+SUMMARY:Alarm aus: Willkommens-Call
+DESCRIPTION:Willkommens-Call zum Start von Alarm aus. Online.
+LOCATION:Online
+END:VEVENT
+END:VCALENDAR

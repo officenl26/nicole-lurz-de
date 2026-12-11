@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicole Lurz//Alarm aus und Winter-Paket//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Winter-Paket: letzte Mission Gesundheit.machbar
+BEGIN:VEVENT
+UID:winter-ende@nicole-lurz.de
+DTSTAMP:20261211T120000Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Winter-Paket: letzte Mission Gesundheit.machbar
+DESCRIPTION:Die zehnte Mission von Gesundheit.machbar. Die WhatsApp-Gruppe endet mit diesem Tag.
+END:VEVENT
+END:VCALENDAR
