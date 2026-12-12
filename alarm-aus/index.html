@@ -1,0 +1,1028 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0F1A14">
+<title>Alarm aus · Das 13-Wochen-Mentoring für hochfunktionale Frauen in den Wechseljahren · Nicole Lurz</title>
+<meta name="description" content="Alarm aus: 13 Wochen Mentoring für hochfunktionale Frauen in den Wechseljahren, mit Fokus auf Nervensystem und Stoffwechsel. Höchstens zehn Frauen, Start am 18. Februar 2027.">
+<link rel="icon" href="../favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="../favicon-180.png">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../images/nicole-portrait-praxis.jpg" as="image">
+<link rel="stylesheet" href="../premium.css">
+<style>
+  /* Salespage „Alarm aus“, Fassung 2 (09.12.2026).
+     Bildidee: Waldlichtung. Oben dunkler Wald (Alarm), Nicole im warmen Licht draußen, nach unten wird es hell und ruhig.
+     Farben nur aus design.md (Tannenmoos Twilight): Waldgrün, Dunkelgrün, Oliv, Salbei, Helles Salbei, Fast-Weiß, Marineblau. */
+  :root{--wald:#0F1A14;--tief:#0A130E;--karte:#131F18;--dunkel:#1F2D24;--oliv:#3D5A2E;--salbei:#7AA890;--salbei2:#95C0A8;--hell:#A8BAB0;--weiss:#E8F0E8;--fliess:#CDD9CF;--marine:#1B4C93;--marine2:#2560B5;--r:22px}
+  html{scroll-behavior:smooth}
+  body{background:var(--weiss);color:var(--dunkel);font-family:'Inter',sans-serif;font-size:17px}
+  .grain,.cursor{display:none!important}
+  .w{max-width:1160px;margin:0 auto;padding:0 1.5rem}
+  .tx{max-width:700px}
+  .it{font-family:'Spectral',Georgia,serif;font-style:italic;font-weight:500}
+  .kicker{display:inline-flex;align-items:center;gap:.6rem;font-size:.74rem;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--oliv);margin-bottom:1rem}
+  .kicker::before{content:none}
+  section{padding:5.5rem 0;position:relative}
+  h2{font-family:'Spectral',Georgia,serif;font-weight:500;font-size:clamp(1.85rem,4vw,2.75rem);line-height:1.15;color:var(--wald);margin-bottom:1.5rem;letter-spacing:-.01em}
+  h2 .it{color:var(--oliv)}
+  p{line-height:1.75;margin-bottom:1.1rem}
+  strong{color:var(--wald)}
+  .mark{background:linear-gradient(transparent 62%,rgba(122,168,144,.45) 62%);padding:0 .1em}
+  .ico{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:none}
+
+  /* Ankündigungsleiste und Kopf */
+  .ann{position:fixed;top:0;left:0;right:0;z-index:90;background:var(--marine);color:#fff;font-size:.86rem;text-align:center;padding:.5rem 1rem;line-height:1.35}
+  .ann b{font-weight:600}
+  .ann a{color:#fff;text-decoration:underline;text-underline-offset:3px;margin-left:.6rem;font-weight:600}
+  .hd{position:fixed;left:0;right:0;top:36px;z-index:85;background:rgba(15,26,20,.92);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);transition:box-shadow .3s}
+  .hd.sc{box-shadow:0 10px 30px -20px rgba(0,0,0,.8)}
+  .hd-in{max-width:1160px;margin:0 auto;padding:.9rem 1.5rem;display:flex;align-items:center;gap:2rem}
+  .logo{font-family:'Spectral',serif;font-size:23px;font-weight:500;color:var(--weiss);white-space:nowrap;text-decoration:none}
+  .logo .ll{color:var(--salbei);font-style:italic;margin-left:.22em}
+  .hd nav{display:flex;gap:1.8rem;margin-left:auto}
+  .hd nav a{color:var(--fliess);font-size:.92rem;font-weight:500;text-decoration:none;padding:.4rem 0;border-bottom:1.5px solid transparent;transition:color .2s,border-color .2s}
+  .hd nav a:hover{color:var(--salbei);border-color:var(--salbei)}
+  .hd .hbtn{background:var(--salbei);color:var(--wald);font-weight:600;font-size:.92rem;border-radius:999px;padding:.7rem 1.3rem;text-decoration:none;white-space:nowrap;transition:background .2s}
+  .hd .hbtn:hover{background:var(--salbei2)}
+
+  /* Buttons */
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:.6rem;text-align:center;font-family:'Inter',sans-serif;font-size:1rem;font-weight:600;line-height:1.35;text-decoration:none;border:0;border-radius:999px;padding:1rem 1.8rem;min-height:54px;cursor:pointer;transition:box-shadow .2s,transform .2s,background-color .2s}
+  .btn-m{background:var(--marine);color:#fff}
+  .btn-m:hover{background:var(--marine2);box-shadow:0 14px 28px -12px rgba(27,76,147,.8);transform:translateY(-1px)}
+  .btn-s{background:var(--salbei);color:var(--wald)}
+  .btn-s:hover{background:var(--salbei2);transform:translateY(-1px)}
+  .btn-g{background:transparent;color:var(--wald);box-shadow:inset 0 0 0 2px rgba(15,26,20,.3)}
+  .btn-g:hover{box-shadow:inset 0 0 0 2px var(--wald)}
+  .dark .btn-g{color:var(--weiss);box-shadow:inset 0 0 0 2px rgba(232,240,232,.35)}
+  .dark .btn-g:hover{box-shadow:inset 0 0 0 2px var(--weiss)}
+  .btn:focus-visible,summary:focus-visible,.hd a:focus-visible{outline:3px solid var(--salbei2);outline-offset:3px}
+  .hero{flex-direction:column;align-items:stretch}
+  .hero>.w{width:100%}
+  .proof{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:3rem;padding-top:2rem;border-top:1px solid rgba(122,168,144,.22)}
+  .proof .pf{display:flex;align-items:center;gap:.8rem;color:var(--fliess);font-size:.86rem;line-height:1.35}
+  .proof .pf span b{display:block;color:var(--weiss);font-size:.95rem;font-weight:600}
+  .proof .big{font-family:'Spectral',serif;font-weight:500;font-size:2.2rem;color:var(--salbei);line-height:1}
+  .proof .cert img{width:58px;height:58px;border-radius:12px;background:#fff;padding:3px;flex:none}
+  .proof .stars{display:flex;gap:2px;flex:none}
+  .proof .st{width:15px;height:15px;fill:#E3B341}
+  .proof .pf{min-width:0}
+  @media(max-width:640px){.proof{grid-template-columns:1fr 1fr;gap:1.4rem 1rem}.proof .pf{flex-direction:column;align-items:flex-start;gap:.45rem;font-size:.82rem}.proof .cert img{width:48px;height:48px}.cert-me img{width:60px;height:60px}}
+  .cert-me{display:flex;align-items:center;gap:1rem;background:var(--weiss);border-radius:16px;padding:.8rem 1rem;margin:0 0 1.6rem;max-width:460px}
+  .cert-me img{width:72px;height:72px;flex:none;border-radius:10px;background:#fff}
+  .cert-me p{margin:0;font-size:.9rem;line-height:1.45;color:var(--dunkel)}
+  .ctb{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:2rem}
+  .ctb.c{justify-content:center}
+  .btn .ico{width:20px;height:20px}
+
+  .dark{background:var(--wald);color:var(--fliess)}
+  .dark h1,.dark h2,.dark h3,.dark strong{color:var(--weiss)}
+  .dark h2 .it{color:var(--salbei)}
+  .dark .kicker{color:var(--salbei)}
+
+  /* Übergänge als weiche Wellen */
+  .wv{display:block;width:100%;height:70px;margin-top:-1px}
+  .wv.flip{transform:scaleY(-1);margin-top:0;margin-bottom:-1px}
+
+  /* Hero */
+  .hero{padding:9.5rem 0 4rem;background:radial-gradient(90% 70% at 85% 30%,rgba(61,90,46,.55) 0%,transparent 60%),radial-gradient(70% 45% at 0% 62%,rgba(27,76,147,.2) 0%,transparent 70%),var(--wald);overflow:hidden}
+  .hero::before{content:"";position:absolute;inset:0;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)' opacity='.06'/%3E%3C/svg%3E");pointer-events:none}
+  .hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:3.5rem;align-items:center;position:relative}
+  .zg{display:inline-flex;align-items:center;gap:.55rem;font-size:.92rem;font-weight:500;color:var(--weiss);background:rgba(122,168,144,.16);border:1px solid rgba(122,168,144,.4);border-radius:999px;padding:.45rem 1rem .45rem .7rem;margin-bottom:1.5rem}
+  .zg i{width:8px;height:8px;border-radius:50%;background:var(--salbei);box-shadow:0 0 0 4px rgba(122,168,144,.25);flex:none}
+  .hero h1{font-weight:500;font-size:clamp(2.3rem,5vw,3.7rem);line-height:1.06;letter-spacing:-.02em;margin-bottom:1.5rem}
+  .hero h1 .it{color:var(--salbei);display:block}
+  .hero .sub{font-size:clamp(1.05rem,1.9vw,1.17rem);color:var(--fliess);max-width:35rem}
+  .facts{display:grid;grid-template-columns:repeat(4,auto);justify-content:start;gap:.6rem;margin:1.8rem 0 0;padding:0;list-style:none}
+  .facts li{display:flex;flex-direction:column;background:rgba(19,31,24,.85);border:1px solid rgba(122,168,144,.22);border-radius:14px;padding:.6rem .9rem;min-width:7rem}
+  .facts small{font-size:.7rem;letter-spacing:.12em;text-transform:uppercase;color:var(--hell)}
+  .facts b{font-family:'Spectral',serif;font-weight:500;font-size:1.2rem;color:var(--weiss)}
+  .facts li.hl{background:var(--marine);border-color:var(--marine)}
+  .facts li.hl small{color:#cfe0ff}
+  .photo{position:relative;justify-self:center;width:100%;max-width:430px}
+  .photo .arch{border-radius:220px 220px 26px 26px;overflow:hidden;aspect-ratio:4/5;box-shadow:0 50px 80px -40px rgba(0,0,0,.9);border:1px solid rgba(122,168,144,.3)}
+  .photo .arch img{width:100%;height:100%;object-fit:cover;object-position:center 25%}
+  .photo .ring{position:absolute;inset:-18px -18px auto auto;width:120px;height:120px;border-radius:50%;border:1.5px dashed rgba(122,168,144,.5)}
+  .pulse{position:absolute;left:-46px;bottom:34px;width:250px;background:rgba(232,240,232,.95);color:var(--wald);border-radius:18px;padding:.85rem 1rem .7rem;box-shadow:0 24px 50px -20px rgba(0,0,0,.7)}
+  .pulse .top{display:flex;justify-content:space-between;align-items:baseline;font-size:.68rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--oliv)}
+  .pulse .top .it{font-size:1.25rem;letter-spacing:0;text-transform:none;color:var(--marine)}
+  .pulse svg{width:100%;height:54px;display:block;margin-top:.2rem}
+  .pulse .a{stroke:#8a9a90;stroke-width:2.2;fill:none;stroke-linejoin:round;stroke-linecap:round}
+  .pulse .b{stroke:var(--marine);stroke-width:2.6;fill:none;stroke-linecap:round}
+  .tag10{position:absolute;right:-14px;top:42%;background:var(--salbei);color:var(--wald);border-radius:14px;padding:.6rem .85rem;font-size:.8rem;font-weight:600;line-height:1.3;box-shadow:0 18px 40px -20px rgba(0,0,0,.7)}
+  .tag10 b{display:block;font-family:'Spectral',serif;font-size:1.5rem;font-weight:500;line-height:1}
+
+  /* Spiegel-Abschnitt */
+  .two{display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:start}
+  .quote-big{font-family:'Spectral',serif;font-style:italic;font-size:clamp(1.4rem,2.6vw,1.9rem);line-height:1.35;color:var(--wald);padding:2.4rem 1.8rem 1.6rem;background:#fff;border-radius:var(--r);position:relative;margin-top:2.2rem}
+  .quote-big::before{content:"„";position:absolute;top:-58px;left:20px;font-size:6.5rem;color:var(--salbei);line-height:1}
+  .quote-big small{display:block;margin-top:.8rem;font-family:'Inter',sans-serif;font-style:normal;font-size:.88rem;line-height:1.6;color:var(--oliv)}
+  .chips{list-style:none;padding:0;margin:1.4rem 0 0;display:grid;gap:.7rem}
+  .chips li{display:flex;gap:.9rem;align-items:flex-start;background:#fff;border-radius:16px;padding:1rem 1.1rem;line-height:1.55;border:1px solid rgba(61,90,46,.12)}
+  .chips li .ico{color:var(--marine);margin-top:.1rem}
+
+  /* Körper-Karten */
+  .s-weiss{background:#fff}
+  .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin:2rem 0 3rem;list-style:none;padding:0}
+  .cards li{background:var(--weiss);border-radius:18px;padding:1.4rem 1.3rem;line-height:1.55;position:relative}
+  .cards li .bub{width:46px;height:46px;border-radius:50%;display:grid;place-items:center;background:var(--wald);color:var(--salbei);margin-bottom:.9rem}
+  .alltag{display:grid;grid-template-columns:.9fr 1.1fr;gap:3rem;align-items:center}
+  .alltag .img{border-radius:var(--r);overflow:hidden;aspect-ratio:4/5;position:relative;margin:0}
+  .alltag .img img{width:100%;height:100%;object-fit:cover;object-position:center 12%}
+  .alltag .img figcaption{position:absolute;left:1rem;right:1rem;bottom:1rem;background:rgba(15,26,20,.82);color:var(--weiss);border-radius:14px;padding:.9rem 1rem;font-family:'Spectral',serif;font-style:italic;font-size:1.15rem;line-height:1.35;backdrop-filter:blur(6px)}
+  .pull{font-family:'Spectral',serif;font-style:italic;font-size:clamp(1.35rem,2.8vw,1.75rem);line-height:1.4;color:var(--wald);border-left:3px solid var(--marine);padding-left:1.1rem;margin:1.6rem 0}
+
+  /* Hormone */
+  .s-salbei{background:var(--salbei);color:var(--wald)}
+  .s-salbei h2,.s-salbei strong{color:var(--wald)}
+  .s-salbei h2 .it{color:var(--weiss)}
+  .s-salbei .kicker{color:var(--wald)}
+  .flow{display:grid;grid-template-columns:1fr auto 1fr auto 1fr;gap:.6rem;align-items:stretch;margin:2.2rem 0 2.4rem}
+  .flow .st{background:var(--weiss);border-radius:18px;padding:1.3rem 1.2rem}
+  .flow .st .n{font-family:'Spectral',serif;font-style:italic;color:var(--marine);font-size:1.6rem;line-height:1}
+  .flow .st h3{font-family:'Inter',sans-serif;font-size:1.02rem;font-weight:600;color:var(--wald);margin:.5rem 0 .3rem;line-height:1.35;letter-spacing:0}
+  .flow .st p{font-size:.94rem;line-height:1.55;margin:0}
+  .flow .ar{display:grid;place-items:center;color:var(--wald)}
+  .flow .st.last{background:var(--wald);color:var(--fliess)}
+  .flow .st.last h3{color:var(--weiss)} .flow .st.last .n{color:var(--salbei)}
+  .s-salbei .cols{display:grid;grid-template-columns:1fr 1fr;gap:2.5rem}
+
+  /* Energie-Modell */
+  .model{display:grid;grid-template-columns:1fr 1fr;gap:3.5rem;align-items:center}
+  .egoist{display:grid;gap:1rem}
+  .eg{display:flex;gap:1rem;background:var(--weiss);border-radius:18px;padding:1.3rem}
+  .eg .bub{width:52px;height:52px;border-radius:14px;display:grid;place-items:center;background:var(--marine);color:#fff;flex:none}
+  .eg.zwei .bub{background:var(--oliv)}
+  .eg h3{font-family:'Spectral',serif;font-weight:500;font-size:1.35rem;color:var(--wald);margin:.2rem 0 .3rem}
+  .eg .lab{font-size:.7rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--oliv)}
+  .eg p{margin:0;font-size:.98rem;line-height:1.6}
+  .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:.8rem;margin:2.2rem 0 1.4rem;padding:0;list-style:none;position:relative}
+  .steps::before{content:"";position:absolute;left:12%;right:12%;top:34px;height:2px;background:repeating-linear-gradient(90deg,var(--salbei) 0 8px,transparent 8px 14px)}
+  .steps li{position:relative;text-align:center}
+  .steps .bub{width:68px;height:68px;border-radius:50%;margin:0 auto .7rem;display:grid;place-items:center;background:var(--wald);color:var(--salbei);border:5px solid #fff;position:relative}
+  .steps li:nth-child(3) .bub{background:var(--marine);color:#fff}
+  .steps b{display:block;color:var(--wald);font-size:1rem}
+  .steps span{font-size:.86rem;color:var(--oliv);line-height:1.45;display:block;margin-top:.2rem}
+
+  /* Zukunft */
+  .fut{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem;margin-top:2rem}
+  .fut div{background:#fff;border-radius:18px;padding:1.3rem 1.4rem;border-left:4px solid var(--salbei);line-height:1.65}
+  .fut div:first-child{grid-column:1/-1;background:var(--wald);color:var(--weiss);border-left-color:var(--marine);font-family:'Spectral',serif;font-style:italic;font-size:1.3rem;line-height:1.5;padding:1.6rem 1.8rem}
+
+  /* Gruppe */
+  .grp{display:grid;grid-template-columns:.8fr 1.2fr;gap:4rem;align-items:center}
+  .circle{position:relative;aspect-ratio:1;max-width:340px;width:100%;margin:0 auto}
+  .circle svg{width:100%;height:100%}
+
+  /* Ablauf */
+  .track{list-style:none;padding:0;margin:2.4rem 0 0;display:grid;grid-template-columns:repeat(11,1fr);gap:.4rem;position:relative}
+  .track::before{content:"";position:absolute;left:5%;right:5%;top:15px;height:2px;background:linear-gradient(90deg,var(--salbei),var(--marine))}
+  .track li{text-align:center;position:relative;font-size:.82rem;line-height:1.35;color:var(--dunkel)}
+  .track .dot{width:32px;height:32px;border-radius:50%;margin:0 auto .6rem;background:var(--weiss);border:2px solid var(--salbei);display:grid;place-items:center;font-size:.72rem;font-weight:700;color:var(--wald);position:relative}
+  .track li.call .dot{background:var(--wald);border-color:var(--wald);color:var(--salbei)}
+  .track li.big .dot{background:var(--marine);border-color:var(--marine);color:#fff}
+  .track li.eins .dot{background:#fff;border:2px dashed var(--marine);color:var(--marine);font-size:.62rem}
+  .track li.eins{color:var(--marine)}
+  .track li.eins b{color:var(--marine)}
+  .track b{display:block;color:var(--wald);font-size:.9rem}
+  .track li.frei b{color:var(--oliv)}
+  .legend{display:flex;flex-wrap:wrap;gap:1.2rem;font-size:.86rem;color:var(--oliv);margin-top:1.4rem}
+  .legend span{display:inline-flex;align-items:center;gap:.45rem}
+  .legend i{width:12px;height:12px;border-radius:50%;display:inline-block}
+  .calls{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-top:1.2rem}
+  .calls .cl{background:#fff;border-radius:18px;padding:1.3rem 1.5rem;border-left:4px solid var(--wald)}
+  .calls .cl.w1{grid-column:1/-1;border-left-color:var(--salbei)}
+  .calls .lab{display:block;font-size:.72rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--marine);margin-bottom:.45rem}
+  .calls h3{font-family:'Spectral',serif;font-weight:500;font-size:1.28rem;line-height:1.3;color:var(--wald);margin-bottom:.45rem}
+  .calls p{margin:0;font-size:.97rem;line-height:1.65}
+  .h3c{font-family:'Spectral',serif;font-weight:500;font-size:1.6rem;color:var(--wald);margin:0}
+  .ablauf-txt{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-top:2.8rem}
+  .ablauf-txt div{background:#fff;border-radius:18px;padding:1.4rem 1.5rem}
+  .ablauf-txt h3{font-family:'Spectral',serif;font-weight:500;font-size:1.3rem;color:var(--wald);margin-bottom:.5rem;display:flex;align-items:center;gap:.6rem}
+  .ablauf-txt h3 .ico{color:var(--marine)}
+  .ablauf-txt p{margin:0;font-size:.98rem;line-height:1.65}
+
+  /* Über mich */
+  .me-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:4rem;align-items:start}
+  .me-photo{position:relative}
+  .me-photo img{width:100%;border-radius:var(--r);object-fit:cover;aspect-ratio:4/5;object-position:center 20%}
+  .me-photo .since{position:absolute;right:-18px;bottom:28px;background:var(--marine);color:#fff;border-radius:16px;padding:.8rem 1rem;font-size:.82rem;line-height:1.3;box-shadow:0 20px 40px -20px rgba(0,0,0,.6)}
+  .me-photo .since b{display:block;font-family:'Spectral',serif;font-size:1.7rem;font-weight:500;line-height:1}
+  .sig{font-family:"Spectral",Georgia,serif;font-style:italic;font-weight:500;font-size:2.4rem;line-height:1;color:var(--oliv);margin:.6rem 0 1.6rem;letter-spacing:.01em}
+  .tq{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-top:1rem}
+  blockquote{background:var(--weiss);border-radius:18px;padding:1.4rem 1.5rem;margin:0;position:relative}
+  blockquote p{font-family:'Spectral',serif;font-style:italic;font-size:1.08rem;line-height:1.55;color:var(--wald);margin-bottom:.7rem}
+  blockquote cite{font-style:normal;font-size:.86rem;color:var(--oliv);font-weight:600}
+
+  /* Preis */
+  .preis{background:radial-gradient(80% 60% at 50% 0%,rgba(61,90,46,.5),transparent 70%),var(--wald);scroll-margin-top:90px}
+  .preis-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:start;margin-top:2.4rem}
+  .pk{background:var(--weiss);color:var(--dunkel);border-radius:26px;padding:2.4rem 2.2rem;box-shadow:0 50px 90px -50px rgba(0,0,0,.9);position:relative;overflow:hidden}
+  .pk::after{content:"";position:absolute;right:-60px;top:-60px;width:180px;height:180px;border-radius:50%;background:rgba(122,168,144,.25);pointer-events:none}
+  .pk .badge{display:inline-block;background:var(--marine);color:#fff;font-size:.76rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;border-radius:999px;padding:.45rem .95rem;margin-bottom:1.1rem;position:relative;z-index:1}
+  .pk .pr{font-family:'Spectral',serif;font-weight:500;font-size:clamp(3rem,7vw,3.8rem);color:var(--wald);line-height:1;position:relative;z-index:1}
+  .pk .pr s{font-family:'Inter',sans-serif;font-size:1.05rem;font-weight:500;color:var(--oliv);margin-left:.6rem;text-decoration-thickness:1.5px}
+  .seats{display:flex;align-items:center;gap:.7rem;margin:1rem 0 1.4rem;font-size:.92rem;color:var(--oliv)}
+  .seats .row{display:flex;gap:5px}
+  .seats i{width:16px;height:16px;border-radius:50%;background:var(--marine);display:inline-block}
+  .wert{background:#fff;border-radius:18px;padding:1.1rem 1.2rem;margin:0 0 1.4rem;border:1px solid rgba(61,90,46,.15)}
+  .wert .wt{font-size:.74rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--oliv);margin:0 0 .5rem}
+  .wert table{width:100%;border-collapse:collapse;font-size:.92rem}
+  .wert td{padding:.42rem 0;border-bottom:1px dashed rgba(61,90,46,.2);vertical-align:top}
+  .wert td+td{text-align:right;white-space:nowrap;padding-left:1rem;color:var(--wald);font-weight:600}
+  .wert tr.sum td{border-bottom:2px solid var(--wald);font-weight:700}
+  .wert tr.du td{border:0;color:var(--marine);font-weight:700;font-size:1rem;padding-top:.6rem}
+  .wert .offen{color:#B0413E}
+  .wert .wl-wert{margin:.7rem 0 0;font-size:.86rem;color:var(--oliv)}
+  .pk ul{list-style:none;padding:0;margin:0 0 1.4rem}
+  .pk ul li{display:flex;gap:.7rem;padding:.55rem 0;line-height:1.5;border-bottom:1px solid rgba(61,90,46,.12)}
+  .pk ul li .ico{color:var(--oliv);width:20px;height:20px;margin-top:.15rem}
+  .pk strong{color:var(--wald)}
+  .pk .pay{font-size:.95rem;background:#fff;border-radius:14px;padding:1rem 1.1rem;margin-bottom:1.2rem}
+  .pk .btn{width:100%}
+  .pk .sonder{font-size:.92rem;color:var(--oliv);margin:1.2rem 0 0;text-align:center}
+  .pk .sonder a{color:var(--marine);font-weight:600}
+  .boni{display:grid;gap:1rem}
+  .bon{background:var(--karte);border:1px solid rgba(122,168,144,.25);border-radius:22px;overflow:hidden;display:grid;grid-template-columns:150px 1fr}
+  .bon .pic{background:var(--dunkel);position:relative;overflow:hidden;min-height:100%}
+  .bon .pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:top center}
+  .bon .body{padding:1.4rem 1.4rem 1.3rem}
+  .bon .lab{display:inline-block;font-size:.7rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--wald);background:var(--salbei);border-radius:999px;padding:.3rem .7rem;margin-bottom:.7rem}
+  .bon.wl .lab{background:var(--marine);color:#fff}
+  .bon .pic.ic{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.2rem;background:linear-gradient(160deg,var(--marine),#123a73);color:#fff;text-align:center;padding:1rem}
+  .bon .pic.ic .ico{width:30px;height:30px;color:var(--salbei2);margin-bottom:.3rem}
+  .bon .pic.ic b{font-family:"Spectral",serif;font-weight:500;font-size:1.9rem;line-height:1}
+  .bon .pic.ic span{font-size:.85rem;opacity:.85}
+  .passt{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-top:2rem}
+  .passt>div{border-radius:18px;padding:1.4rem 1.5rem}
+  .passt .ja{background:var(--weiss);border-left:4px solid var(--salbei)}
+  .passt .nein{background:#F3F5F2;border-left:4px solid var(--hell)}
+  .passt h3{font-family:'Spectral',serif;font-weight:500;font-size:1.3rem;color:var(--wald);margin-bottom:.5rem;display:flex;gap:.55rem;align-items:center}
+  .passt .ja .ico{color:var(--oliv)}
+  .passt .nein .ico{color:var(--hell)}
+  .passt p{margin:0;font-size:.98rem;line-height:1.65}
+  .stimmen{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-top:2rem}
+  .stimmen blockquote{background:#fff}
+  .bon h3{font-family:'Spectral',serif;font-weight:500;font-size:1.35rem;color:var(--weiss);margin-bottom:.5rem;line-height:1.25}
+  .bon p{font-size:.95rem;line-height:1.62;margin:0;color:var(--fliess)}
+  .warum{max-width:760px;margin:3rem auto 0;text-align:center;color:var(--fliess);font-family:'Spectral',serif;font-style:italic;font-size:1.25rem;line-height:1.55}
+
+  /* FAQ */
+  .faq{display:grid;grid-template-columns:.9fr 1.1fr;gap:4rem;align-items:start}
+  details{background:#fff;border-radius:16px;margin-bottom:.7rem;border:1px solid rgba(61,90,46,.12);transition:border-color .2s}
+  details[open]{border-color:var(--salbei)}
+  summary{cursor:pointer;list-style:none;padding:1.15rem 3.4rem 1.15rem 1.3rem;font-weight:600;color:var(--wald);position:relative;line-height:1.45}
+  summary::-webkit-details-marker{display:none}
+  summary::after{content:"+";position:absolute;right:1rem;top:50%;transform:translateY(-50%);width:28px;height:28px;border-radius:50%;background:var(--weiss);color:var(--wald);display:grid;place-items:center;font-size:1.2rem;font-weight:500;line-height:1;transition:transform .2s,background .2s}
+  details[open] summary::after{transform:translateY(-50%) rotate(45deg);background:var(--salbei)}
+  details p{padding:0 1.3rem 1.2rem;margin:0}
+
+  /* Schluss */
+  .schluss{background:var(--wald);color:var(--fliess);text-align:center;overflow:hidden}
+  .schluss h2{color:var(--weiss)} .schluss h2 .it{color:var(--salbei)}
+  .schluss p{max-width:620px;margin-left:auto;margin-right:auto}
+  .schluss .wave2{width:min(520px,90%);margin:0 auto 2rem;display:block}
+  .hinweis{font-size:.85rem;color:var(--hell);margin-top:2.2rem}
+  .footer{background:var(--tief)}
+  .footer .footer-copy,.footer .footer-copy a{color:var(--hell)!important;opacity:1!important}
+
+  /* Handy-Leiste */
+  .bar{position:fixed;left:.75rem;right:.75rem;bottom:.75rem;z-index:80;display:none;align-items:center;justify-content:space-between;gap:.8rem;background:var(--wald);color:var(--weiss);border:1px solid rgba(122,168,144,.35);border-radius:16px;padding:.65rem .65rem .65rem 1rem;box-shadow:0 20px 40px -20px rgba(0,0,0,.7);transform:translateY(160%);transition:transform .3s ease-out}
+  .bar.on{transform:none}
+  .bar span{font-size:.84rem;line-height:1.35}
+  .bar b{color:var(--salbei)}
+  .bar .btn{min-height:46px;padding:.7rem 1.1rem;font-size:.92rem;white-space:nowrap}
+
+  /* Einblenden nur als Zusatz: ohne JavaScript ist alles sichtbar, nach 4 Sekunden auch sonst */
+  .js .rv{opacity:0;transform:translateY(16px);transition:opacity .55s ease-out,transform .55s ease-out}
+  .js .rv.in{opacity:1;transform:none}
+
+  @media (max-width:1020px){
+    .hd nav{display:none}
+    .hd .hbtn{margin-left:auto}
+    .facts{grid-template-columns:repeat(2,auto)}
+    .proof{grid-template-columns:1fr 1fr;gap:1.2rem .8rem}
+    .proof .big{font-size:1.7rem}
+    .track{grid-template-columns:1fr;gap:0;max-width:480px}
+    .track::before{left:15px;right:auto;top:12px;bottom:12px;width:2px;height:auto;background:linear-gradient(180deg,var(--salbei),var(--marine))}
+    .track li{text-align:left;display:grid;grid-template-columns:32px 4.2rem 1fr;align-items:center;gap:.9rem;padding:.4rem 0}
+    .track .dot{margin:0}
+    .track b{font-size:.95rem}
+    .track li span{font-size:.95rem}
+  }
+  @media (max-width:860px){
+    section{padding:4rem 0}
+    .hero{padding:8.5rem 0 3rem}
+    .hero-grid,.two,.alltag,.model,.grp,.me-grid,.preis-grid,.faq,.s-salbei .cols,.ablauf-txt{grid-template-columns:1fr;gap:2rem}
+    .ablauf-txt div[style]{grid-column:auto!important}
+    .photo{max-width:320px;margin:.5rem auto 0}
+    .pulse{left:-8px;width:210px;bottom:16px}
+    .tag10{right:-6px}
+    .cards{grid-template-columns:1fr 1fr}
+    .flow{grid-template-columns:1fr}
+    .flow .ar{transform:rotate(90deg);height:28px}
+    .steps{grid-template-columns:1fr 1fr;row-gap:1.6rem}
+    .steps::before{display:none}
+    .fut{grid-template-columns:1fr}
+    .ctb .btn{width:100%}
+    .me-photo{max-width:360px}
+    .me-photo .since{right:-6px}
+    .tq,.stimmen,.calls,.passt{grid-template-columns:1fr}
+    .circle{max-width:260px}
+    .bar{display:flex}
+    .footer{padding-bottom:6.5rem!important}
+    .wv{height:44px}
+  }
+  @media (max-width:560px){
+    .w{padding:0 1.15rem}
+    .ann{font-size:.76rem;padding:.45rem .6rem}
+    .ann a,.ann .hm{display:none}
+    .hd{top:32px}
+    .hd-in{padding:.75rem 1.15rem}
+    .logo{font-size:21px}
+    .hd .hbtn{padding:.6rem 1rem;font-size:.85rem}
+    .cards{grid-template-columns:1fr;gap:.7rem}
+    .cards li{display:flex;gap:.9rem;align-items:flex-start;padding:1.1rem}
+    .cards li .bub{margin:0;flex:none;width:42px;height:42px}
+    .pk{padding:2rem 1.3rem}
+    .pk .pr s{display:block;margin:.5rem 0 0}
+    .bon{grid-template-columns:1fr}
+    .bon .pic{height:190px;min-height:0}
+    .facts li{min-width:0}
+    .hero h1{font-size:2.25rem}
+    .kicker{letter-spacing:.12em}
+  }
+  @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.js .rv{opacity:1;transform:none;transition:none}.bar,.hd{transition:none}}
+
+  /* Fassung 2 */
+  .wm{display:inline-flex;align-items:center;gap:.35em;font-family:'Spectral',serif;font-weight:500;line-height:1;margin:0 0 1rem;color:var(--marine)}
+  .wm .wm-a{letter-spacing:-.01em}
+  .wm .wm-b{font-style:italic;font-weight:600}
+  .wm .wm-l{width:2.1em;height:.7em;flex:none}
+  .dark .wm,.wm-hero{color:#7FB5C9}
+  .wm-hero{font-size:clamp(2.6rem,5.4vw,3.8rem);margin-bottom:1.1rem}
+  .wm-hero .wm-b{color:#7FB5C9}
+  .wm-hero .wm-l{color:#4E8FA8}
+  .wm-s{font-size:2rem;display:flex;margin-bottom:.8rem}
+  .wm-s .wm-l{color:#4E8FA8}
+  .pk .wm{color:var(--marine)!important}
+  .pk .wm .wm-b{color:#2560B5}
+  .pk .wm .wm-l{color:#4E8FA8}
+  .wm-schluss{font-size:clamp(2.4rem,5vw,3.4rem);justify-content:center;display:flex}
+  .wm-schluss .wm-b{color:#7FB5C9}
+  .wm-schluss .wm-l{color:#4E8FA8}
+  .am{font-family:'Spectral',serif;font-style:italic;font-weight:600;color:var(--marine);font-size:1.08em;white-space:nowrap}
+  .dark .am{color:#7FB5C9}
+  .stmt{text-align:center;max-width:820px;margin:3rem auto 1rem;padding:2.2rem 1.6rem;border-top:2px solid var(--marine);border-bottom:2px solid var(--marine)}
+  .stmt p{margin:0}
+  .stmt .s1{font-size:1.1rem;color:var(--dunkel)}
+  .stmt .s2{font-family:'Spectral',serif;font-weight:500;font-size:clamp(2rem,4.8vw,3.2rem);line-height:1.15;color:var(--marine);margin:.5rem 0 .7rem}
+  .stmt .s3{font-family:'Spectral',serif;font-style:italic;font-size:clamp(1.2rem,2.4vw,1.5rem);line-height:1.4;color:var(--wald)}
+
+  .s-blau{background:#EDF1F6;color:var(--dunkel)}
+  .s-blau .kicker{color:var(--marine)}
+  .s-blau h2 .it{color:var(--marine)}
+  .s-blau .h3c{color:var(--marine)}
+
+  .mx{max-width:960px;margin:1.6rem auto 2rem}
+  .pulls{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:14px}
+  .pulls article{background:#131F18;border:1px solid rgba(122,168,144,.28);border-radius:16px;padding:1.3rem 1.4rem;color:#CDD9CF}
+  .pulls h3{font-size:1.05rem;font-weight:600;color:#E8F0E8;margin:0 0 .4rem}
+  .pulls p{margin:0;font-size:.95rem;line-height:1.55}
+  .pull-tag{display:inline-block;font-size:.68rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:#0F1A14;background:#7FB5C9;border-radius:30px;padding:.25rem .7rem;margin-bottom:.6rem}
+  .pulls article:first-child .pull-tag{background:#7AA890}
+  .matrix-bild{background:#131F18;border:1px solid rgba(122,168,144,.28);border-radius:18px;padding:1.6rem 1.6rem 1.4rem}
+  .matrix-bild svg{width:100%;height:auto;display:block;max-width:820px;margin:0 auto}
+  .matrix-bild .m-hoch{display:none;max-width:380px}
+  @media(max-width:600px){.matrix-bild .m-quer{display:none}.matrix-bild .m-hoch{display:block}.matrix-bild{padding:1.2rem 1rem}}
+  .m-kreis{stroke-width:2;transition:opacity .35s ease,stroke-width .35s ease}
+  .m-titel{font-family:'Inter',sans-serif;font-weight:600;font-size:18.5px;fill:#E8F0E8;text-anchor:middle}
+  .m-sub{font-family:'Spectral',Georgia,serif;font-style:italic;font-size:17px;fill:#A8BAB0;text-anchor:middle}
+  .m-pfeil{fill:none;stroke:#E3A85C;stroke-linecap:round;transition:stroke-width .35s ease}
+  .m-fluss{fill:none;stroke:rgba(15,26,20,.55);stroke-linecap:round;stroke-dasharray:2 14;transition:stroke-width .35s ease}
+  @media (prefers-reduced-motion:no-preference){.m-fluss{animation:fliessen 1.4s linear infinite}}
+  @keyframes fliessen{to{stroke-dashoffset:-32}}
+  .regler{display:grid;grid-template-columns:auto 1fr auto;gap:14px;align-items:center;max-width:620px;margin:1.4rem auto 0;font-size:.8rem;letter-spacing:.06em;text-transform:uppercase;color:#A8BAB0}
+  .regler label{grid-column:1/-1;text-align:center;font-weight:600;letter-spacing:.14em;color:#E8F0E8}
+  .regler input{width:100%;accent-color:#7AA890;height:28px;cursor:pointer}
+  .regler-text{text-align:center;max-width:58ch;margin:.9rem auto 0;font-family:'Spectral',Georgia,serif;font-style:italic;font-size:1.2rem;line-height:1.45;color:#E8F0E8;min-height:2.9em}
+  .legende{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:14px}
+  .legende article{background:#131F18;border:1px solid rgba(122,168,144,.2);border-radius:12px;padding:1rem 1.1rem;color:#A8BAB0}
+  .legende article.fokus{border-color:#7AA890;background:#1F2D24}
+  .legende h3{font-size:.95rem;font-weight:600;color:#E8F0E8;display:flex;align-items:center;gap:.5rem;margin:0 0 .3rem}
+  .legende h3 i{width:10px;height:10px;border-radius:50%;flex:none}
+  .legende p{margin:0;font-size:.88rem;line-height:1.5}
+  @media(max-width:900px){.legende{grid-template-columns:1fr 1fr}}
+  @media(max-width:720px){.pulls{grid-template-columns:1fr}}
+  @media(max-width:520px){.legende{grid-template-columns:1fr}}
+
+  .claim{text-align:center;margin:2.4rem auto 1.6rem;max-width:820px}
+  .claim .c1{font-family:'Spectral',serif;font-weight:500;font-size:clamp(2rem,4.6vw,3.2rem);line-height:1.1;color:var(--marine);margin:0}
+  .claim .c2{font-size:1.1rem;margin:.6rem 0 1rem}
+  .claim .c3{font-family:'Spectral',serif;font-style:italic;font-size:1.2rem;color:var(--wald);opacity:.85;margin:0}
+  .spek{background:#fff;border-radius:22px;padding:1.6rem 1.8rem 1.3rem;max-width:880px;margin:0 auto 2rem}
+  .sp-bar{position:relative;display:flex;border-radius:999px;overflow:visible;height:52px;background:linear-gradient(90deg,#1B4C93 0%,#2560B5 18%,#7AA890 52%,#1F2D24 100%)}
+  .sp-bar span{flex:1;display:flex;align-items:center;justify-content:center;font-family:'Spectral',serif;font-style:italic;font-weight:600;font-size:1.15rem;color:#0F1A14}
+  .sp-bar .z1,.sp-bar .z3{color:#E8F0E8}
+  .sp-du{position:absolute;left:62%;top:50%;width:26px;height:26px;border-radius:50%;background:#fff;border:4px solid var(--marine);transform:translate(-50%,-50%)}
+  .sp-lab{position:absolute;left:73%;top:-10px;bottom:-10px;border-left:3px dashed var(--wald)}
+  .sp-txt{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-top:1rem;font-size:.9rem}
+  .sp-txt p{margin:0}
+  .sp-a{color:var(--oliv)}
+  .sp-b{text-align:right;color:var(--wald);font-weight:600}
+  .topf-box{background:#fff;border-radius:22px;padding:1.6rem 1.8rem;max-width:880px;margin:1rem auto 2rem}
+  .topf-box .et{font-size:.74rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--oliv);margin:0 0 .9rem}
+  .schalter{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1rem}
+  .schalter button{font:inherit;font-size:.9rem;font-weight:600;padding:.55rem 1rem;border-radius:999px;border:1.5px solid var(--oliv);background:#fff;color:var(--wald);cursor:pointer;transition:background .2s,color .2s}
+  .schalter button.an{background:var(--wald);color:#fff;border-color:var(--wald)}
+  .schalter button.an.rot{background:#B0413E;border-color:#B0413E}
+  .topf{display:flex;height:70px;border-radius:14px;overflow:hidden}
+  .topf div{flex:1 1 0;min-width:0;display:flex;align-items:center;justify-content:center;font-size:.9rem;font-weight:600;color:#fff;white-space:nowrap;overflow:hidden;transition:flex-grow 1.2s ease}
+  #tNerv{background:#4E8FA8}#tImmun{background:#7AA890}#tStoff{background:#E3A85C;color:#0F1A14}#tRes{background:#A8BAB0;color:#0F1A14}
+  .topf-t{margin:1rem 0 0;min-height:3.2em;font-size:1rem;line-height:1.6}
+  .horm{background:var(--marine);color:#fff;border-radius:24px;padding:2rem 2.2rem;max-width:880px;margin:2.4rem auto 0;box-shadow:0 30px 60px -40px rgba(15,26,20,.7)}
+  .horm .kicker{color:#cfe0f5!important}
+  .horm h3{font-family:'Spectral',serif;font-style:italic;font-weight:500;font-size:clamp(1.6rem,3.4vw,2.2rem);margin:0 0 .6rem;color:#fff}
+  .horm p{margin:0 0 1.2rem;font-size:1.05rem;line-height:1.6;color:#e6eef9}
+  .hflow{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem}
+  .hflow li{background:rgba(255,255,255,.1);border-radius:16px;padding:1rem 1.1rem;font-size:.95rem;line-height:1.5}
+  .hflow b{display:block;font-family:'Spectral',serif;font-size:1.6rem;color:#cfe0f5;font-weight:500;margin-bottom:.2rem}
+  .lern{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:1.2rem}
+  .lern div{background:#fff;border-radius:18px;padding:1.3rem 1.4rem;border-top:4px solid var(--salbei)}
+  .lern div:nth-child(2){border-top-color:#E3A85C}.lern div:nth-child(3){border-top-color:#4E8FA8}
+  .lern h4{font-family:'Spectral',serif;font-weight:500;font-size:1.25rem;color:var(--wald);margin:0 0 .4rem}
+  .lern p{margin:0;font-size:.96rem;line-height:1.6}
+  .neuro{background:var(--wald);color:var(--fliess);border-radius:22px;padding:1.6rem 1.9rem;margin-top:1.4rem;display:grid;grid-template-columns:auto 1fr;gap:1.4rem;align-items:center}
+  .neuro .n66{font-family:'Spectral',serif;font-size:3.6rem;line-height:1;color:var(--salbei)}
+  .neuro .n66 small{display:block;font-family:'Inter',sans-serif;font-size:.8rem;color:var(--fliess);letter-spacing:.1em;text-transform:uppercase}
+  .neuro p{margin:0 0 .6rem;line-height:1.65}
+  .sp-leg{display:none}
+  @media(max-width:600px){.sp-bar{height:26px}.sp-bar span{font-size:0!important}.sp-leg{display:grid;grid-template-columns:1fr 1fr 1fr;margin-top:.5rem;font-family:'Spectral',serif;font-style:italic;font-weight:600;font-size:.88rem;color:#0F1A14}.sp-leg span:nth-child(2){text-align:center}.sp-leg span:nth-child(3){text-align:right}.sp-du{left:60%;width:18px;height:18px;border-width:3px}.sp-lab{left:78%}.topf{flex-direction:column;height:230px}.topf div{font-size:.85rem}}
+  @media(max-width:860px){.hflow,.lern{grid-template-columns:1fr}.sp-bar span{font-size:.9rem}.sp-txt{grid-template-columns:1fr}.sp-b{text-align:left}.neuro{grid-template-columns:1fr}}
+
+  .ups{font-family:'Spectral',serif;font-style:italic;font-size:1.6rem;line-height:1.3;color:var(--oliv);margin:1.6rem 0}
+  .faces{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-top:2rem}
+  .face{background:#fff;border-radius:18px;padding:1.4rem 1.5rem;border-top:4px solid var(--marine)}
+  .face h3{font-family:'Spectral',serif;font-style:italic;font-weight:500;font-size:1.3rem;color:var(--wald);margin:0 0 .5rem}
+  .face p{margin:0;font-size:.98rem;line-height:1.65}
+  .fq{background:var(--weiss);margin-top:1rem;padding:.9rem 1.1rem}
+  .fq p{font-size:.98rem!important}
+  .try{background:var(--wald);color:var(--fliess);border-radius:22px;padding:1.8rem 2rem;margin-top:2.4rem;max-width:760px;margin-left:auto;margin-right:auto}
+  .try h3{font-family:'Spectral',serif;font-weight:500;font-size:1.6rem;color:var(--weiss);margin:0 0 .6rem}
+  .try p{margin:0 0 .8rem;line-height:1.65}
+  .vn-in{font-family:'Spectral',serif;font-style:italic;font-size:1.25rem;color:var(--oliv);margin-top:1rem}
+  @media(max-width:860px){.faces{grid-template-columns:1fr}}
+
+  .who{font-family:'Spectral',serif;font-style:italic;font-size:1.25rem;color:var(--salbei2);margin:0 0 1rem;display:flex;align-items:center;gap:.7rem}
+  .play{position:absolute;right:6%;bottom:30%;display:flex;flex-direction:column;align-items:center;gap:.45rem;pointer-events:none}
+  .play .pb{width:74px;height:74px;border-radius:50%;background:rgba(15,26,20,.72);border:2px dashed rgba(232,240,232,.75);display:grid;place-items:center}
+  .play svg{width:30px;height:30px;fill:#E8F0E8;margin-left:4px}
+  .play .pl{font-size:.75rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:#fff;background:rgba(15,26,20,.72);padding:.25rem .6rem;border-radius:999px}
+  .chips2{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2rem}
+  .energy{background:#fff;border-radius:22px;padding:1.6rem 1.8rem;margin:2.2rem auto;max-width:860px;box-shadow:0 30px 60px -40px rgba(15,26,20,.6)}
+  .energy .et{font-size:.74rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--oliv);margin:0 0 .9rem}
+  .energy .eb{display:flex;height:64px;border-radius:14px;overflow:hidden;font-size:.86rem}
+  .energy .eb span{display:flex;align-items:center;padding:0 1rem;color:#fff}
+  .energy .e1{flex:5.2;background:var(--wald)}
+  .energy .e2{flex:2.6;background:var(--marine)}
+  .energy .e3{flex:1.4;background:repeating-linear-gradient(135deg,#E8F0E8 0 8px,#d6e3d8 8px 16px);color:var(--wald)!important}
+  .energy .es{margin:.8rem 0 0;font-size:.92rem;color:var(--dunkel)}
+  .vn{display:grid;gap:1rem;margin-top:2rem}
+  .vn-row{display:grid;grid-template-columns:170px 1fr 1fr;gap:1rem;align-items:stretch}
+  .vn-l{font-family:'Spectral',serif;font-style:italic;font-size:1.25rem;color:var(--oliv);margin:0;padding-top:1.1rem}
+  .vn-a,.vn-b{border-radius:18px;padding:1.1rem 1.3rem}
+  .vn-a{background:#F3F5F2;color:var(--dunkel)}
+  .vn-b{background:#EDF1F6;border-left:4px solid var(--marine)}
+  .vn-t{display:block;font-size:.7rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;margin-bottom:.35rem;color:var(--hell)}
+  .vn-b .vn-t{color:var(--marine)}
+  .vn p{margin:0;font-size:.98rem;line-height:1.6}
+  .btn-g2{background:transparent;border:1.5px solid var(--oliv);color:var(--wald)}
+  .calls-acc{margin-top:2.6rem;display:grid;gap:.6rem}
+  .acc-h{font-family:'Spectral',serif;font-size:1.5rem;color:var(--wald);margin:0 0 .4rem}
+  .acc-h span{font-family:'Inter',sans-serif;font-size:.8rem;color:var(--oliv);margin-left:.5rem}
+  details.call{background:#fff;border-radius:16px;padding:0 1.3rem;border-left:4px solid var(--wald)}
+  details.call summary{cursor:pointer;list-style:none;padding:1rem 2rem 1rem 0;position:relative}
+  details.call summary::-webkit-details-marker{display:none}
+  details.call summary::after{content:"+";position:absolute;right:0;top:50%;transform:translateY(-50%);font-size:1.5rem;color:var(--oliv)}
+  details.call[open] summary::after{content:"\2212"}
+  details.call .lab{display:block;font-size:.7rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--marine);margin-bottom:.2rem}
+  details.call .ct{font-family:'Spectral',serif;font-size:1.18rem;color:var(--wald)}
+  details.call .cb{display:block;margin-top:.35rem;font-size:.95rem;line-height:1.5;color:var(--oliv)}
+  details.call .cb::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--marine);margin-right:.5rem;vertical-align:middle}
+  details.call p{margin:0 0 1.1rem;font-size:.97rem;line-height:1.65}
+  .dazu{background:#fff;border-radius:22px;padding:1.6rem 1.8rem;margin-top:2rem}
+  .dazu h3{font-family:'Spectral',serif;font-weight:500;font-size:1.4rem;color:var(--wald);margin:0 0 .6rem}
+  .dazu ul{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:1fr 1fr;gap:.9rem 1.6rem}
+  .dazu li{display:flex;gap:.7rem;font-size:.97rem;line-height:1.55}
+  .dazu .ico{color:var(--marine);flex:none;margin-top:.2rem}
+  .grp2{margin-top:3rem}
+  .bon-h{font-size:.8rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--salbei);margin:.8rem 0 0}
+  .wert .offen,.bon .offen{color:#E07A6F}
+  .wl-cd{background:var(--marine);color:#fff;border-radius:999px;padding:.5rem 1rem;font-size:.85rem;font-weight:600;margin:0 0 .2rem;justify-self:start}
+
+  @media(max-width:860px){.chips2,.dazu ul{grid-template-columns:1fr}.vn-row{grid-template-columns:1fr;gap:.5rem}.vn-l{padding-top:.6rem}.energy .eb{height:auto;flex-direction:column}.energy .eb span{padding:.7rem 1rem}.energy .e1,.energy .e2,.energy .e3{flex:none}.energy .e1{min-height:84px}.energy .e2{min-height:44px}.energy .e3{min-height:26px}}
+</style>
+<script>document.documentElement.classList.add('js')</script>
+<script defer src="../js/nl-consent.js"></script>
+<script data-goatcounter="https://nicolelurz.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-sun" viewBox="0 0 24 24"><path d="M12 2v8"/><path d="m4.93 10.93 1.41 1.41"/><path d="M2 18h2"/><path d="M20 18h2"/><path d="m19.07 10.93-1.41 1.41"/><path d="M22 22H2"/><path d="m8 6 4-4 4 4"/><path d="M16 18a4 4 0 0 0-8 0"/></symbol>
+  <symbol id="i-coffee" viewBox="0 0 24 24"><path d="M10 2v2"/><path d="M14 2v2"/><path d="M6 2v2"/><path d="M16 8a1 1 0 0 1 1 1v8a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V9a1 1 0 0 1 1-1h14a4 4 0 1 1 0 8h-1"/></symbol>
+  <symbol id="i-ruler" viewBox="0 0 24 24"><path d="M21.3 15.3a2.4 2.4 0 0 1 0 3.4l-2.6 2.6a2.4 2.4 0 0 1-3.4 0L2.7 8.7a2.41 2.41 0 0 1 0-3.4l2.6-2.6a2.41 2.41 0 0 1 3.4 0Z"/><path d="m14.5 12.5 2-2"/><path d="m11.5 9.5 2-2"/><path d="m8.5 6.5 2-2"/><path d="m17.5 15.5 2-2"/></symbol>
+  <symbol id="i-stairs" viewBox="0 0 24 24"><path d="M3 21h5v-5h5v-5h5V6h3"/><path d="M3 21h18"/></symbol>
+  <symbol id="i-thermo" viewBox="0 0 24 24"><path d="M14 4v10.54a4 4 0 1 1-4 0V4a2 2 0 0 1 4 0Z"/></symbol>
+  <symbol id="i-steth" viewBox="0 0 24 24"><path d="M11 2v2"/><path d="M5 2v2"/><path d="M5 3H4a2 2 0 0 0-2 2v4a6 6 0 0 0 12 0V5a2 2 0 0 0-2-2h-1"/><path d="M8 15a6 6 0 0 0 12 0v-3"/><circle cx="20" cy="10" r="2"/></symbol>
+  <symbol id="i-moon" viewBox="0 0 24 24"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></symbol>
+  <symbol id="i-pulse" viewBox="0 0 24 24"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></symbol>
+  <symbol id="i-battery" viewBox="0 0 24 24"><rect width="16" height="10" x="2" y="7" rx="2"/><path d="M22 11v2"/><path d="M6 11v2"/><path d="M10 11v2"/></symbol>
+  <symbol id="i-book" viewBox="0 0 24 24"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></symbol>
+  <symbol id="i-bulb" viewBox="0 0 24 24"><path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5"/><path d="M9 18h6"/><path d="M10 22h4"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/></symbol><symbol id="i-heart" viewBox="0 0 24 24"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></symbol>
+  <symbol id="i-cal" viewBox="0 0 24 24"><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M16 2v4"/><path d="M8 2v4"/><path d="M3 10h18"/><path d="m9 16 2 2 4-4"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></symbol>
+  <symbol id="i-users" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></symbol>
+  <symbol id="i-chat" viewBox="0 0 24 24"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="m10 8 6 4-6 4Z"/></symbol>
+  <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.3-.4.8-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2c0 1.3.9 2.5 1 2.7.1.2 1.8 2.8 4.4 3.9 1.6.7 2.3.8 3.1.7.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.6-.3Z"/></symbol>
+</svg>
+
+<div class="ann" id="ann"><span id="annt"><span class="hm">Frühbucherpreis: </span><b>5 Plätze zu 999 €</b><span class="hm"> bis 31.12.2026</span></span><span id="cd"></span><a href="#preis">Zum Preis</a></div>
+<header class="hd" id="hd"><div class="hd-in">
+  <a href="#top" class="logo" aria-label="Nicole Lurz, nach oben"><span class="lf">Nicole</span><span class="ll">Lurz</span></a>
+  <nav aria-label="Seitenbereiche"><a href="#modell">Worum es geht</a><a href="#ablauf">Ablauf</a><a href="#nicole">Über mich</a><a href="#fragen">Fragen</a></nav>
+  <a class="hbtn" href="#preis">Ja, ich bin dabei</a>
+</div></header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero dark"><div class="w hero-grid">
+    <div>
+      <p class="wm wm-hero" aria-label="Alarm aus"><span class="wm-a">Alarm</span><svg class="wm-l" viewBox="0 0 120 40" aria-hidden="true"><path d="M2 22 L14 22 L19 6 L25 36 L31 4 L37 34 L43 14 L49 26 L55 20" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" opacity=".55"/><path d="M55 20 C68 12 78 12 90 20 S108 28 118 20" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round"/></svg><span class="wm-b">aus</span></p>
+      <p class="kicker" style="margin-bottom:.35rem">Das exklusive 13-Wochen-Mentoring für Frauen 45+</p>
+      <p class="who">Für dich, wenn du im Job und zu Hause alles am Laufen hältst</p>
+      <h1>„Eigentlich ist&nbsp;nichts. <span class="it">Ich funktioniere halt.“</span></h1>
+      <p class="sub">Kennst du den Satz von dir? Vielleicht hast du schon einiges ausprobiert und spürst trotzdem, dass irgendwo noch etwas blockiert. Oft ist es dein Nervensystem, das schon lange im Alarm läuft, ohne dass du es merkst. In 13 Wochen holen wir es da raus, damit du morgens wieder mit Kraft aufstehst und dich wieder wie du selbst fühlst. Du bist mit höchstens neun anderen Frauen zusammen und die Übungen passen zwischen zwei Termine.</p>
+      <ul class="facts">
+        <li><small>Start</small><b>Do 18.02.2027</b></li>
+        <li><small>Dauer</small><b>13 Wochen</b></li>
+        <li><small>Gruppe</small><b>höchstens 10</b></li>
+        <li class="hl"><small>Frühbucher</small><b>999 €</b></li>
+      </ul>
+      <div class="ctb">
+        <a class="btn btn-s" href="#preis">Ja, jetzt bin ich mal dran</a>
+        <a class="btn btn-g" href="https://wa.me/491799383238?text=Hallo%20Nicole%2C%20ich%20habe%20eine%20Frage%20zu%20Alarm%20aus" target="_blank" rel="noopener"><svg class="ico"><use href="#i-wa"/></svg>Ich kläre vorher noch eine Frage mit Nicole</a>
+      </div>
+    </div>
+    <div class="photo">
+      <span class="ring" aria-hidden="true"></span>
+      <div class="arch"><img src="../images/nicole-portrait-praxis.jpg" alt="Nicole Lurz in ihrer Praxis, sie lächelt dich an" width="1100" height="1466"></div>
+      <div class="play" title="Video folgt"><span class="pb"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg></span><span class="pl">Video folgt</span></div>
+      <div class="pulse" role="img" aria-label="Eine unruhige Linie wird zu einer ruhigen Welle">
+        <div class="top"><span>Alarm</span><span class="it">aus</span></div>
+        <svg viewBox="0 0 240 54" aria-hidden="true"><path class="a" d="M2 30 L18 30 L24 10 L31 48 L38 6 L46 50 L53 16 L60 40 L67 22 L74 34 L82 28"/><path class="b" d="M82 28 C98 18 110 18 124 26 S152 36 166 28 S194 20 208 26 S228 30 238 28"/></svg>
+      </div>
+    </div>
+  </div>
+  <div class="w proof" aria-label="Erfahrung und Auszeichnungen">
+    <div class="pf cert"><img src="../images/winter-paket/zertifikat.png" alt="Zertifikat Chronisch gesund Mentor, Institut für Regenerationsmedizin" width="320" height="320"><span><b>Zertifizierte Mentorin</b>für Regenerationsmedizin</span></div>
+    <div class="pf"><b class="big">14+</b><span><b>Jahre Praxis</b>als Heilpraktikerin in Wiesloch</span></div>
+    <div class="pf"><b class="big">1.500+</b><span><b>Frauen</b>habe ich schon begleitet</span></div>
+    <div class="pf"><span class="stars"><svg class="st" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.5 1.3 6.6L12 17.2l-5.9 3.3 1.3-6.6-4.9-4.5 6.6-.8z"/></svg><svg class="st" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.5 1.3 6.6L12 17.2l-5.9 3.3 1.3-6.6-4.9-4.5 6.6-.8z"/></svg><svg class="st" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.5 1.3 6.6L12 17.2l-5.9 3.3 1.3-6.6-4.9-4.5 6.6-.8z"/></svg><svg class="st" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.5 1.3 6.6L12 17.2l-5.9 3.3 1.3-6.6-4.9-4.5 6.6-.8z"/></svg><svg class="st" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.5 1.3 6.6L12 17.2l-5.9 3.3 1.3-6.6-4.9-4.5 6.6-.8z"/></svg></span><span><b>5,0 Sterne</b>auf ProvenExpert</span></div>
+  </div></section>
+  <svg class="wv" viewBox="0 0 1440 70" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0h1440v28c-180 30-360 42-560 30S520 14 320 22 80 52 0 40Z" fill="#0F1A14"/></svg>
+
+  <!-- Spiegel -->
+  <section style="padding-top:3.5rem"><div class="w">
+    <div class="tx rv">
+      <p class="kicker">Kennst du das?</p>
+      <h2>„Mir geht's doch gut. <span class="it">Ich hab halt viel um die Ohren.“</span></h2>
+      <p>Du bist die, die den Laden zusammenhält, im Job genauso wie zu Hause. Wenn irgendwo was brennt, rufen sie dich an. Und meistens hast du die Lösung schon, bevor die anderen das Problem zu Ende erzählt haben. Krank bist du nicht und jammern liegt dir auch nicht, dafür hättest du gar keine Zeit. Und wenn irgendwo etwas liegen bleibt, sagst du „Ich mach das schnell mal“.</p>
+      <p>Wenn Aufgaben verteilt werden, bist du als Erste dabei. Du wirst Elternsprecherin, weil es keiner machen will und es ja irgendwer machen muss. Den Kuchen für den Spieltag deiner Tochter backst du und um die Weihnachtsgeschenke für die ganze Familie kümmerst du dich auch.</p>
+      <p>Früher hat dir das sogar Freude gemacht. Nur merkst du seit ein paar Jahren, dass du dich immer mehr zurücknimmst, damit dich bloß keiner fragt. Und auf einmal heißt es zu Hause: „Du bist so anders geworden. Dir ist irgendwie alles egal.“</p>
+      <p>Dabei bist du nicht gleichgültig, du bist überfordert. Das sieht nur keiner, weil du nach außen immer noch die bist, die alles wuppt. Innen drin fühlst du dich leer und ausgelaugt. Also stürzt du dich in die Arbeit, weil du dich da wenigstens noch spürst und merkst, dass du etwas wert bist. Mit deinem Partner gibt es öfter Streit und manchmal fragst du dich schon, ob du depressiv bist.</p>
+      <p>Eigentlich passen dir nur deine alten Rollen nicht mehr, wie Kleider, aus denen du herausgewachsen bist. Das stresst dich und kostet dich jeden Tag Energie.</p>
+      <p class="ups">Und ups, wo bin ich eigentlich dabei geblieben?</p>
+      <p>Dein Körper meldet sich übrigens längst. Nur kam das so langsam, dass es dir inzwischen normal vorkommt.</p>
+    </div>
+    <ul class="chips chips2 rv">
+        <li><svg class="ico"><use href="#i-sun"/></svg><span>Morgens wachst du wie gerädert auf, obwohl die Nacht eigentlich ruhig war.</span></li>
+        <li><svg class="ico"><use href="#i-heart"/></svg><span>Auf den Urlaub hast du dich früher wochenlang gefreut. Jetzt buchst du ihn halt.</span></li>
+        <li><svg class="ico"><use href="#i-pulse"/></svg><span>Wegen einer Socke im Flur gehst du schneller hoch, als dir lieb ist. Hinterher ärgerst du dich über dich selbst.</span></li>
+        <li><svg class="ico"><use href="#i-chat"/></svg><span>Auf die Frage, wo ihr essen geht, sagst du „Entscheide du, mir ist es egal“.</span></li>
+        <li><svg class="ico"><use href="#i-stairs"/></svg><span>Auf der Treppe in den zweiten Stock musst du kurz stehen bleiben, weil dir die Luft ausgeht.</span></li>
+        <li><svg class="ico"><use href="#i-cal"/></svg><span>Am Sonntag liegst du auf dem Sofa und dein Kopf plant nebenbei schon die ganze Woche.</span></li>
+        <li><svg class="ico"><use href="#i-moon"/></svg><span>Nachts um drei bist du hellwach, obwohl du abends kaum die Augen aufhalten konntest.</span></li>
+        <li><svg class="ico"><use href="#i-thermo"/></svg><span>Eigentlich ist alles in Ordnung und trotzdem nervt dich gerade alles.</span></li>
+    </ul>
+    <div class="tx rv" style="margin:2.6rem auto 0">
+      <p>Jedes einzelne davon kannst du wegerklären. Zusammen zeigen sie dir, dass dein Nervensystem seit Jahren auf Alarm steht.</p>
+      <div class="quote-big">Ich funktioniere nur noch. Aber ich bin ja belastbar, das ist halt so.“<small>Diesen Satz höre ich in meiner Arbeit seit über 14 Jahren. Und ich sage dir, das ist nicht halt so. Das ist ein Nervensystem, das seit Jahren keinen Feierabend hatte.</small></div>
+    </div>
+  </div></section>
+
+  <!-- Mechanismus -->
+  <svg class="wv flip" viewBox="0 0 1440 70" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0h1440v28c-180 30-360 42-560 30S520 14 320 22 80 52 0 40Z" fill="#EDF1F6"/></svg>
+  <section class="s-blau" id="modell" style="padding-top:3rem;scroll-margin-top:90px"><div class="w">
+    <div class="tx rv">
+      <p class="kicker">Was dahintersteckt</p>
+      <h2>„Warum bin ich nur <span class="it">so anders geworden?“</span></h2>
+      <p>Du bist nicht gleichgültig geworden und schwach bist du auch nicht. Dir fehlt Energie.</p>
+    </div>
+    <div class="claim rv">
+      <p class="c1">Alles im Leben erfordert Energie.</p>
+      <p class="c2">Jeder Gedanke und jede Treppenstufe. Und auch deine Gesundheit.</p>
+      <p class="c3">„Gesundheit ist nicht das Wegbleiben von Beschwerden und Krankheiten. Gesundheit ist Lebensenergie.“</p>
+    </div>
+    <div class="spek rv" role="img" aria-label="Gesundheit als Spektrum von Ich lebe über Ich funktioniere bis Ich existiere">
+      <div class="sp-bar"><span class="z1">Ich lebe</span><span class="z2">Ich funktioniere</span><span class="z3">Ich existiere</span><i class="sp-du" aria-hidden="true"></i><i class="sp-lab" aria-hidden="true"></i></div>
+      <div class="sp-leg" aria-hidden="true"><span>Ich lebe</span><span>Ich funktioniere</span><span>Ich existiere</span></div>
+      <div class="sp-txt"><p class="sp-a">Hier stehen viele Frauen, die zu mir kommen. Beim Arzt heißt es, alles in Ordnung.</p><p class="sp-b">Erst hier steht im Labor zum ersten Mal was drin.</p></div>
+    </div>
+    <div class="tx rv">
+      <p>Deine Energie entsteht in deinen Zellen und dein Stoffwechsel verteilt sie. Zwei Systeme bedienen sich dabei zuerst, dein Nervensystem und dein Immunsystem. Sie sind egoistisch und das müssen sie auch sein, weil sie dich am Leben halten.</p>
+    </div>
+    <div class="mx rv">
+      <div class="pulls" style="grid-template-columns:1fr">
+        <article><span class="pull-tag">Brain Pull</span><h3>Wenn der Stress zieht</h3><p>Unter Stress wird dein Gehirn egoistisch und zieht über die Stressachse Zucker und Fett zu sich. Für den Moment ist das sinnvoll. Hält der Stress an, fehlt die Energie woanders.</p></article>
+      </div>
+      <div class="matrix-bild">
+        <svg class="m-quer" viewBox="0 0 760 340" role="img" aria-labelledby="m-svg-titel">
+          <title id="m-svg-titel">Brain Pull: Unter Dauerstress zieht dein Gehirn den größten Teil der Energie aus deinem Energietopf zu sich. Für den Rest von dir, deine Abwehr und deine Hormone, bleibt kaum etwas übrig.</title>
+          <defs>
+            <marker id="spitze" viewBox="0 0 10 10" refX="3" refY="5" markerWidth="40" markerHeight="40" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#E3A85C"/></marker>
+            <marker id="spitze-k" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#6E7F74"/></marker>
+          </defs>
+          <circle class="m-kreis" cx="165" cy="175" r="100" fill="rgba(227,168,92,.10)" stroke="#E3A85C"/>
+          <text class="m-titel" x="165" y="170">Dein Energietopf</text>
+          <text class="m-sub" x="165" y="196">Zucker und Fett</text>
+          <text x="392" y="88" font-family="Inter" font-size="12" font-weight="600" letter-spacing="2" fill="#A8BAB0" text-anchor="middle" transform="rotate(-14 392 88)">STRESSACHSE</text>
+          <path class="m-pfeil" d="M272 138 L 470 96" stroke-width="18" marker-end="url(#spitze)"/>
+          <path class="m-fluss" d="M272 138 L 470 96" stroke-width="18"/>
+          <path d="M272 214 L 516 258" fill="none" stroke="#6E7F74" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="3 7" marker-end="url(#spitze-k)"/>
+          <circle cx="606" cy="88" r="84" fill="none" stroke="#7AA890" stroke-width="1" stroke-dasharray="4 5" opacity=".8"/>
+          <circle class="m-kreis" cx="606" cy="88" r="72" fill="rgba(122,168,144,.18)" stroke="#7AA890" stroke-width="4"/>
+          <text class="m-titel" x="606" y="84">Dein Gehirn</text>
+          <text class="m-sub" x="606" y="108">im Alarm</text>
+          <g opacity=".5">
+            <circle class="m-kreis" cx="606" cy="262" r="72" fill="none" stroke="#A8BAB0" stroke-dasharray="5 5"/>
+            <text class="m-titel" x="606" y="258" style="font-size:16px">Der Rest von dir</text>
+            <text class="m-sub" x="606" y="281" style="font-size:15px">Abwehr, Hormone</text>
+          </g>
+        </svg>
+        <svg class="m-hoch" viewBox="0 0 360 500" role="img" aria-labelledby="m-svg-titel2">
+          <title id="m-svg-titel2">Brain Pull: Unter Dauerstress zieht dein Gehirn den größten Teil der Energie aus deinem Energietopf zu sich. Für den Rest von dir, deine Abwehr und deine Hormone, bleibt kaum etwas übrig.</title>
+          <defs><marker id="spitze2" viewBox="0 0 10 10" refX="3" refY="5" markerWidth="40" markerHeight="40" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#E3A85C"/></marker><marker id="spitze-k2" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#6E7F74"/></marker></defs>
+          <circle class="m-kreis" cx="180" cy="92" r="84" fill="rgba(227,168,92,.10)" stroke="#E3A85C"/>
+          <text class="m-titel" x="180" y="88">Dein Energietopf</text>
+          <text class="m-sub" x="180" y="113">Zucker und Fett</text>
+          <text x="96" y="238" font-family="Inter" font-size="12" font-weight="600" letter-spacing="2" fill="#A8BAB0" text-anchor="middle" transform="rotate(-68 96 238)">STRESSACHSE</text>
+          <path class="m-pfeil" d="M146 178 L 116 278" stroke-width="18" marker-end="url(#spitze2)"/>
+          <path class="m-fluss" d="M146 178 L 116 278" stroke-width="18"/>
+          <path d="M218 176 L 262 322" fill="none" stroke="#6E7F74" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="3 7" marker-end="url(#spitze-k2)"/>
+          <circle cx="96" cy="410" r="82" fill="none" stroke="#7AA890" stroke-width="1" stroke-dasharray="4 5" opacity=".8"/>
+          <circle class="m-kreis" cx="96" cy="410" r="70" fill="rgba(122,168,144,.18)" stroke="#7AA890" stroke-width="4"/>
+          <text class="m-titel" x="96" y="406">Dein Gehirn</text>
+          <text class="m-sub" x="96" y="430">im Alarm</text>
+          <g opacity=".5">
+            <circle class="m-kreis" cx="280" cy="410" r="72" fill="none" stroke="#A8BAB0" stroke-dasharray="5 5"/>
+            <text class="m-titel" x="280" y="406" style="font-size:15.5px">Der Rest von dir</text>
+            <text class="m-sub" x="280" y="429" style="font-size:15px">Abwehr, Hormone</text>
+          </g>
+        </svg>
+        <p class="regler-text">Steht dein Nervensystem auf Alarm, zieht es die Energie zu sich. Hier setzen die 13 Wochen an.</p>
+      </div>
+    </div>
+    <div class="tx rv">
+      <h3 class="h3c">„Ich hab doch gar keinen Stress.“</h3>
+      <p>Und wenn dir jemand sagt „Entspann dich doch mal“, weißt du gar nicht, was du da entspannen sollst. Das liegt daran, dass dein Nervensystem unter der Oberfläche arbeitet. Sein Job ist, dein Überleben zu sichern. Dafür fragt es deinen Kopf nicht um Erlaubnis. Es spürt Gefahr, lange bevor du sie bemerkst. Deshalb kannst du dich auch nicht in die Ruhe hineindenken.</p>
+    </div>
+    <div class="horm rv">
+      <p class="kicker">Hormone und Wechseljahre</p>
+      <h3>„Dann nehme ich halt Hormone.“</h3>
+      <p>Hormone können wichtige Löcher stopfen und manche Frauen brauchen sie auch. Nur solange die Alarmanlage läuft, kommt dein Hormonsystem nicht ins Gleichgewicht.</p>
+      <ol class="hflow">
+        <li><b>01</b><span>Dein Körper steht seit Jahren auf Alarm, oft ohne dass du es merkst.</span></li>
+        <li><b>02</b><span>Er bedient zuerst die Stresshormone. Da ist er ziemlich kompromisslos.</span></li>
+        <li><b>03</b><span>Die Bausteine fehlen dann für eine gesunde Hormonregulation. Die Wechseljahre sind nur noch der Tropfen, der oben drauf kommt.</span></li>
+      </ol>
+    </div>
+  </div></section>
+  <svg class="wv" viewBox="0 0 1440 70" preserveAspectRatio="none" aria-hidden="true" style="background:#E8F0E8"><path d="M0 0h1440v28c-180 30-360 42-560 30S520 14 320 22 80 52 0 40Z" fill="#EDF1F6"/></svg>
+
+  <!-- Gesichter -->
+  <section style="padding-top:3rem"><div class="w">
+    <div class="tx rv">
+      <p class="kicker">Vielleicht ist es bei dir anders</p>
+      <h2>„Es muss doch noch einen <span class="it">anderen Weg geben.“</span></h2>
+      <p>Vielleicht hast du dich oben gar nicht so richtig wiedererkannt. Und trotzdem kennst du dieses Gefühl, dass du selbst noch etwas tun könntest, wenn du nur wüsstest, was. Irgendwo hakt es und eine richtige Antwort hat dir bisher keiner gegeben.</p>
+    </div>
+    <div class="faces">
+      <div class="face rv"><h3>„Ich brauch eigentlich nur den einen Tipp.“</h3><p>Du hast schon einiges über das Nervensystem gelesen und denkst, das schaffst du auch allein. Das glaube ich dir sogar. Nur reicht ein Tipp selten, weil dein Nervensystem über Wiederholung lernt.</p></div>
+      <div class="face rv"><h3>„Bei mir ist es halt die Schilddrüse.“</h3><p>Du hast eine Diagnose und trotzdem ist die Energie nicht zurückgekommen. Um deine Diagnose geht es im Mentoring nicht. Ich bin aber Therapeutin und Mentorin. Im Einzelgespräch lerne ich deine Situation kennen und bringe meine Erfahrung mit chronischen Erkrankungen mit rein.</p><blockquote class="fq"><p>„Zum ersten Mal hat jemand das Gesamtbild gesehen. Nicht einzelne Symptome, sondern wie alles zusammenhängt.“</p><cite>B. N.</cite></blockquote></div>
+      <div class="face rv"><h3>„Im Kopf habe ich das alles verstanden.“</h3><p>Du hattest einen Einbruch, hast dir Hilfe geholt und es geht dir schon besser. Nur so richtig Energie hast du noch nicht und du traust dir weniger zu als früher. Das passt zusammen, denn mit Verstehen allein beruhigt sich dein Nervensystem kaum. Es lernt über deinen Körper und genau da setzen wir an. Das Mentoring ist keine Therapie. Es läuft begleitend dazu oder kommt danach.</p><blockquote class="fq"><p>„Mit viel Einfühlungsvermögen hat sie mir zu jedem Zeitpunkt Sicherheit und Ruhe vermittelt.“</p><cite>Klientin aus dem Regenerations-Mentoring</cite></blockquote></div>
+      <div class="face rv"><h3>„Die Hormone wirken doch.“</h3><p>Die Hitzewallungen sind weg und eigentlich ist alles in Ordnung. Trotzdem hast du zu nichts mehr so richtig Lust und weißt manchmal gar nicht mehr, was du eigentlich willst. Die Hormone haben deinen Körper beruhigt, die Alarmanlage läuft aber weiter.</p></div>
+    </div>
+    <div class="stmt rv">
+        <p class="s1">So unterschiedlich das aussieht, dahinter steckt bei allen dasselbe.</p>
+        <p class="s2">Dein Nervensystem steht auf Alarm.</p>
+        <p class="s3">Solange das so ist, kommt deine Energie nicht da an, wo du sie brauchst.</p>
+      </div>
+    <div class="try rv">
+      <p class="kicker" style="color:var(--salbei2)">Probier es gleich aus</p>
+      <h3>Drei Atemzüge, eine Minute</h3>
+      <p>Atme ganz normal ein. Dann atme doppelt so lange wieder aus, so als würdest du langsam durch einen Strohhalm pusten. Mach das dreimal hintereinander.</p>
+      <p>Merkst du, wie deine Schultern ein Stück runtergehen? Das ist dein Nervensystem, das gerade einen Gang runterschaltet. Und jetzt stell dir vor, du trainierst so etwas 13 Wochen lang mit Übungen, die zu dir passen.</p>
+    </div>
+  </div></section>
+
+  <!-- Vorher Nachher -->
+  <section class="s-weiss" style="padding-top:3rem"><div class="w">
+    <div class="tx rv">
+      <p class="kicker">Nach 13 Wochen</p>
+      <h2>„Was wäre denn <span class="it">dann anders?“</span></h2>
+    </div>
+    <p class="tx rv vn-in">Die meisten Frauen sagen mir am Anfang, dass sie wieder werden wollen, wie sie waren.</p>
+    <div class="vn">
+      <div class="vn-row rv"><p class="vn-l">Dein Körpergefühl</p><div class="vn-a"><span class="vn-t">Heute</span><p>Wie viel Energie du gerade hast, kannst du schlecht einordnen. Und was du eigentlich brauchst, kannst du kaum benennen.</p></div><div class="vn-b"><span class="vn-t">In 13 Wochen</span><p>Du hast wieder einen Bezug zu deinem Körper und kannst ihn lesen. Deine Energie liest du ab wie deinen Kontostand und es fällt dir immer leichter, deine Bedürfnisse wahrzunehmen und danach zu handeln.</p></div></div>
+      <div class="vn-row rv"><p class="vn-l">Dein Körper</p><div class="vn-a"><span class="vn-t">Heute</span><p>Morgens wachst du wie gerädert auf und auf der Treppe geht dir die Luft aus.</p></div><div class="vn-b"><span class="vn-t">In 13 Wochen</span><p>Du wachst auf und hast Lust auf den Tag. Mitten im Call merkst du, wie fest dein Kiefer ist. Du lockerst ihn, bevor der Nacken zumacht.</p></div></div>
+      <div class="vn-row rv"><p class="vn-l">Deine Abende</p><div class="vn-a"><span class="vn-t">Heute</span><p>Abends reicht es nur noch fürs Sofa. Für dich selbst bleiben die Reste vom Tag, nachdem alle anderen versorgt sind.</p></div><div class="vn-b"><span class="vn-t">In 13 Wochen</span><p>Abends hast du noch Energie für dich. Und wenn du nachts doch mal aufwachst, weißt du, was du tun kannst.</p></div></div>
+      <div class="vn-row rv"><p class="vn-l">Dein Ja und dein Nein</p><div class="vn-a"><span class="vn-t">Heute</span><p>Du sagst Ja, obwohl du todmüde bist. Deine eigenen Sachen rutschen wieder ans Ende der Liste.</p></div><div class="vn-b"><span class="vn-t">In 13 Wochen</span><p>Wenn du Nein meinst, sagst du Nein und musst es niemandem erklären. Und wenn dich jemand fragt, was du dir für die nächsten Jahre wünschst, hast du eine Antwort.</p></div></div>
+      <div class="vn-row rv"><p class="vn-l">Deine Beziehungen</p><div class="vn-a"><span class="vn-t">Heute</span><p>Zu Hause heißt es „Du bist so anders geworden“ und mit deinem Partner gibt es öfter Streit.</p></div><div class="vn-b"><span class="vn-t">In 13 Wochen</span><p>Du sagst, was du brauchst. Die anderen merken, dass du wieder mehr du selbst bist. In der Gruppe erlebst du, wie gut es tut, wenn dich jemand versteht, ohne dass du viel erklären musst.</p></div></div>
+      <div class="vn-row rv"><p class="vn-l">Deine Lust</p><div class="vn-a"><span class="vn-t">Heute</span><p>Eigentlich ist alles in Ordnung und trotzdem freust du dich auf nichts mehr so richtig.</p></div><div class="vn-b"><span class="vn-t">In 13 Wochen</span><p>Du merkst wieder, worauf du Lust hast. Und du sagst es auch. Auf die Frage, wo ihr essen geht, hast du wieder eine Antwort.</p></div></div>
+    </div>
+    <div class="ctb rv" style="justify-content:center;margin-top:2.4rem">
+      <a class="btn btn-s" href="#preis">Ja, ich will meinen Alarm ausschalten</a>
+      <a class="btn btn-g2" href="https://wa.me/491799383238?text=Hallo%20Nicole%2C%20ich%20habe%20eine%20Frage%20zu%20Alarm%20aus" target="_blank" rel="noopener"><svg class="ico"><use href="#i-wa"/></svg>Ich kläre vorher noch eine Frage mit Nicole</a>
+    </div>
+  </div></section>
+
+  <!-- Ablauf -->
+  <section id="ablauf" style="scroll-margin-top:90px"><div class="w">
+    <div class="tx rv">
+      <p class="kicker">So läuft es</p>
+      <h2>13 Wochen, sechs Calls, <span class="it">höchstens zehn Frauen</span></h2>
+      <p>Alle Calls sind online, donnerstags um 18 Uhr. Zum ersten Mal verstehst du, warum dein Körper so reagiert, wie er reagiert. Und du erlebst die Veränderung direkt im Call.</p>
+    </div>
+    <ol class="track rv">
+      <li class="call"><div class="dot"></div><b>18.02.</b><span>Willkommens-Call, 60&nbsp;Min.</span></li>
+      <li class="eins"><div class="dot">1:1</div><b>bis 04.03.</b><span>dein Einzelgespräch, 60&nbsp;Min.</span></li>
+      <li class="call"><div class="dot">1</div><b>04.03.</b><span>Gruppen-Call 1</span></li>
+      <li class="call"><div class="dot">2</div><b>18.03.</b><span>Gruppen-Call 2</span></li>
+      <li class="call"><div class="dot">3</div><b>01.04.</b><span>Gruppen-Call 3</span></li>
+      <li class="eins"><div class="dot">1:1</div><b>April</b><span>dein Check-in mit mir auf WhatsApp</span></li>
+      <li class="call"><div class="dot">4</div><b>15.04.</b><span>Gruppen-Call 4</span></li>
+      <li class="call"><div class="dot">5</div><b>29.04.</b><span>Gruppen-Call 5</span></li>
+      <li class="call"><div class="dot">6</div><b>13.05.</b><span>Gruppen-Call 6</span></li>
+      <li class="eins"><div class="dot">1:1</div><b>bis 03.06.</b><span>dein Abschluss&shy;gespräch, 60&nbsp;Min.</span></li>
+      <li class="call"><div class="dot"></div><b>03.06.</b><span>Check-in-Call</span></li>
+    </ol>
+    <div class="legend"><span><i style="background:#0F1A14"></i>alle zusammen, donnerstags 18 Uhr</span><span><i style="background:#1B4C93"></i>nur du und ich</span></div>
+    
+
+    <div class="rv" style="margin-top:2.6rem">
+      <h3 class="h3c">„Warum soll das diesmal halten?“</h3>
+      <p class="tx" style="margin:.6rem 0 0">Weil wir so arbeiten, wie dein Gehirn lernt. Auf drei Ebenen und mit einem ganzheitlichen Blick, damit aus neuen Routinen echte Gewohnheiten werden.</p>
+    </div>
+    <div class="lern rv">
+      <div><h4>Mit dem Kopf</h4><p>Ich hole dich und dein Gehirn da ab, wo es am liebsten anfängt, mit Fakten, Werkzeugen und dem, was in deinem Körper gerade passiert.</p></div>
+      <div><h4>Mit dem Gefühl</h4><p>Dann geht es über deine Wahrnehmung. In den Übungen spürst du, was sich verändert. Deine Gefühle gehören dazu.</p></div>
+      <div><h4>Mit deiner Energie</h4><p>Und wir schauen auf deine Energie, also darauf, was dir Kraft gibt und was sie dir nimmt.</p></div>
+    </div>
+    <div class="neuro rv">
+      <div class="n66">66<small>Tage</small></div>
+      <div><p>Dein Gehirn baut sich neue Wege. Zu Autobahnen werden sie erst, wenn du sie jeden Tag fährst. Bis eine neue Routine so selbstverständlich ist wie Zähneputzen, dauert es im Schnitt etwa 66 Tage.</p><p style="margin:0">Deshalb dauert <span class="am">Alarm aus</span> 13 Wochen und deshalb gibt es zwischen den Calls kurze Übungen für jeden Tag. Und darum hat auch das Magnesium im Schrank oder die eine Atemübung nie lange gehalten.</p></div>
+    </div>
+    <div class="calls-acc">
+      <p class="acc-h rv">Was sich in den Calls für dich verändert <span>zum Aufklappen mehr</span></p>
+      <details class="call rv"><summary><span class="lab">Do 18.02. · Willkommens-Call</span><span class="ct">„Was will ich eigentlich verändern?“</span><span class="cb">Du gehst mit einem klaren Bild raus, wo du stehst und wo du hinwillst.</span></summary><p>Wir lernen uns kennen und legen gemeinsam ein paar klare Regeln für die Gruppe fest, damit sich jede sicher fühlt. Dann schaust du in Ruhe hin, wo du gerade stehst und was du in diesen 13 Wochen verändern willst. Und in einer kurzen Meditation siehst du, wie sich dein Alltag im Mai anfühlen soll.</p></details>
+      <details class="call rv"><summary><span class="lab">Block 1 · Do 04.03.</span><span class="ct">„Woran merke ich, dass es mir zu viel ist?“</span><span class="cb">Du merkst schon mitten am Tag, dass es zu viel wird. Nicht erst abends auf dem Sofa.</span></summary><p>Wer lange funktioniert, verliert irgendwann den Kontakt zu sich selbst und merkt erst, dass es zu viel war, wenn gar nichts mehr geht. Du lernst die drei Zustände kennen, in denen dein Nervensystem sein kann. Dabei spürst du an deinem eigenen Körper, in welchem du gerade bist. Mit einer ersten kleinen Übung kommst du dann wieder bei dir an.</p></details>
+      <details class="call rv"><summary><span class="lab">Block 2 · Do 18.03.</span><span class="ct">„Warum kriege ich das nicht einfach hin?“</span><span class="cb">Der innere Satz „Reiß dich zusammen“ wird leiser. Du hörst auf, dich für deine Müdigkeit zu verurteilen.</span></summary><p>Solche Gedanken halten den Alarm in deinem Körper wach. Du verstehst, wie dein Nervensystem und dein Immunsystem als zwei Egoisten dein Energiebudget anzapfen. Dann wird dir klar, dass deine Erschöpfung und deine Gereiztheit ein Schutzprogramm deines Körpers sind, das wir Schritt für Schritt lösen.</p></details>
+      <details class="call rv"><summary><span class="lab">Block 3 · Do 01.04.</span><span class="ct">„Wie komme ich runter, wenn ich hochfahre?“</span><span class="cb">Wenn der Puls hochgeht, holst du dich in zwei Minuten selbst wieder runter.</span></summary><p>Du erlebst am eigenen Puls, wie du über deinen Atem innerhalb von Minuten selbst die Bremse ziehst. Damit hast du ein Werkzeug, mit dem du deinem Körper im Alltag jederzeit sagen kannst, dass die Gefahr vorbei ist.</p></details>
+      <details class="call rv"><summary><span class="lab">Block 4 · Do 15.04.</span><span class="ct">„Warum bin ich nachts um drei hellwach?“</span><span class="cb">Du weißt, welche Mahlzeit dich gut durch den Nachmittag bringt und welche dich ins Tief schickt.</span></summary><p>Wir schauen uns an, wie ein schwankender Blutzucker und fehlende Mineralstoffe dein Nervensystem nachts in den Alarm schicken, obwohl du eigentlich todmüde bist. Du bekommst das Rezept für einen einfachen Morgen-Drink und eine Regel für deinen Teller, die deinen Körper über Tag und Nacht stabiler macht.</p></details>
+      <details class="call rv"><summary><span class="lab">Block 5 · Do 29.04.</span><span class="ct">„Wie bleibe ich ruhig, wenn es in mir kocht?“</span><span class="cb">Wenn die Socke wieder im Flur liegt, merkst du den Ärger kommen und entscheidest selbst, was du sagst.</span></summary><p>Ärger und Überforderung bleiben als harte Spannung im Kiefer und im Nacken stecken, wenn sie nicht raus dürfen. Du lernst, diese Spannung morgens in ein paar Minuten abzuschütteln. Außerdem übst du, schwierige Momente auszuhalten, ohne darin unterzugehen.</p></details>
+      <details class="call rv"><summary><span class="lab">Block 6 · Do 13.05.</span><span class="ct">„Und was mache ich, wenn das Mentoring vorbei ist?“</span><span class="cb">Du gehst mit deinem eigenen Plan raus und weißt, was du tust, wenn die nächste volle Woche kommt.</span></summary><p>Das Licht am Abend und die Menschen um dich herum schicken deinem Nervensystem ständig Signale. Wir schauen, wie du dir daraus im Alltag Rückenwind machst. Dann baust du dir deinen persönlichen Kompass mit deinen stärksten Übungen, damit die neue Ruhe auch nach den 13 Wochen bleibt.</p></details>
+    </div>
+    <div class="dazu rv">
+      <h3>Dazu kommen</h3>
+      <ul>
+        <li><svg class="ico"><use href="#i-users"/></svg><span>Dein Einzelgespräch zum Start, 60 Minuten nur du und ich. Wir legen deine Befunde neben deinen Kalender und finden heraus, was dein Nervensystem im Alarm hält.</span></li>
+        <li><svg class="ico"><use href="#i-wa"/></svg><span>Nach der Hälfte der Zeit melde ich mich persönlich bei dir auf WhatsApp.</span></li>
+        <li><svg class="ico"><use href="#i-cal"/></svg><span>Dein Abschlussgespräch, eine Stunde zu zweit, mit deinem persönlichen Kompass für die Zeit danach.</span></li>
+        <li><svg class="ico"><use href="#i-play"/></svg><span>In den Wochen ohne Call kurze Meditationen und Körperübungen und mein Check-in zur Wochenmitte in der WhatsApp-Gruppe.</span></li>
+      </ul>
+    </div>
+    <div class="grp grp2">
+    <div class="circle rv" role="img" aria-label="Zehn Plätze im Kreis, einer davon ist für dich">
+      <svg viewBox="0 0 340 340" aria-hidden="true">
+        <circle cx="170" cy="170" r="128" fill="none" stroke="#A8BAB0" stroke-width="1.5" stroke-dasharray="4 7"/>
+        <circle cx="170" cy="170" r="62" fill="#0F1A14"/>
+        <text x="170" y="168" text-anchor="middle" font-family="Spectral, serif" font-style="italic" font-size="36" fill="#7AA890">10</text>
+        <text x="170" y="191" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" letter-spacing="2" fill="#E8F0E8">FRAUEN</text>
+        <g id="seats"></g>
+      </svg>
+    </div>
+      <div class="rv">
+        <h3 class="h3c">Warum höchstens zehn Frauen?</h3>
+        <p>Frauen erzählen mir oft von Mentorings, die eigentlich gut waren. Nur saßen da so viele im Raum, dass sie sich nicht getraut haben, ihre Frage zu stellen. Beim Nervensystem hat die kleine Gruppe aber einen fachlichen Grund, denn wer sich nicht gesehen fühlt, kommt in Stress.</p>
+        <p>Nervensysteme beruhigen sich nämlich aneinander, das nennt man Co-Regulation. Im besten Fall stehst du nach dem Call ruhiger vom Schreibtisch auf, als du dich hingesetzt hast. Und die anderen Frauen kennen den Satz „Ja, passt schon“ von sich selbst, vor ihnen musst du nichts erklären.</p>
+      </div>
+    </div>
+  </div></section>
+
+  <!-- Über mich -->
+  <section class="s-weiss" id="nicole" style="scroll-margin-top:90px"><div class="w me-grid">
+    <div class="me-photo rv">
+      <img src="../images/nicole-uebermich-2026.jpg" alt="Nicole Lurz draußen im Abendlicht" loading="lazy" width="1100" height="1375">
+      <div class="since"><b>14+</b>Jahre Praxis<br>in Wiesloch</div>
+    </div>
+    <div class="rv">
+      <p class="kicker">Über mich</p>
+      <h2>„Woher weißt du <span class="it">das alles?“</span></h2>
+      <p>Ich war 20 Jahre in der Finanz- und Unternehmensberatung und kenne den Funktionsmodus von innen. Ich habe lange gegen meine eigenen Werte gearbeitet, bis ich ausgebrannt war. Danach habe ich die Heilpraktiker-Ausbildung gemacht, da war meine Tochter gerade mal gut ein Jahr alt.</p>
+      <p>Seit über 14 Jahren habe ich meine Praxis in Wiesloch und seit Corona begleite ich auch Frauen online. Ob ich mit einer Frau über ihre Erschöpfung, ihre Unverträglichkeiten, ihre Schilddrüsenprobleme oder über ihre Wechseljahre spreche, ich lande immer wieder beim Nervensystem, weil auch die Hormone erst ins Gleichgewicht kommen, wenn der Alarm aus ist. Ich bin selbst 55 und mitten in den Wechseljahren.</p>
+      <p>Ich lasse mich auch selbst immer wieder in Mentorings begleiten, weil man den Wald vor lauter Bäumen nicht sieht. Oft weiß ich etwas längst, aber erst wenn jemand von außen draufschaut und ich es in den Übungen erlebe, setze ich es um und irgendwann ist es normal wie Zähneputzen. Bei den Frauen, die zu mir kommen, hat der Funktionsmodus die Verbindung zu sich selbst verschüttet, auch bei denen, die sehr spirituell oder sehr körperbewusst leben. Wenn diese Verbindung wieder da ist, gehen auf einmal Türen auf, weil du wieder an das rankommst, was schon in dir steckt. Ich zeige dir den Weg und stupse dich auch mal an, aber am Steuer sitzt du.</p>
+      <p class="sig">Nicole</p>
+      <div class="cert-me"><img src="../images/winter-paket/zertifikat.png" alt="Zertifikat Chronisch gesund Mentor" width="320" height="320" loading="lazy"><p><b>Zertifizierte Mentorin für Regenerationsmedizin</b><br>Ausbildung „Chronisch gesund“ am Institut für Regenerationsmedizin</p></div>
+      <div class="tq">
+        <blockquote><p>„Am Anfang war ich müde, erschöpft, unruhig. Ich wollte was verändern, aber wusste nicht wie. […] Mir hat es geholfen, dass du mir einen sicheren Raum, Halt und Stabilität gegeben hast, sodass ich mich und meine Größe spüren konnte.“</p><cite>L. M., 38</cite></blockquote>
+        <blockquote><p>„Die Zusammenarbeit mit Nicole war transformierend. Ihre einfühlsame und professionelle Art hat mir geholfen, alte Muster zu lösen und meinen Fokus zu stärken.“</p><cite>Imke, Leitende Angestellte, Bewertung auf ProvenExpert</cite></blockquote>
+      </div>
+    </div>
+  </div></section>
+
+  <!-- Stimmen -->
+  <section class="s-salbei" style="padding-top:3rem"><div class="w">
+    <div class="tx rv">
+      <p class="kicker">Stimmen</p>
+      <h2>„Bringt das wirklich was <span class="it">im Alltag?“</span></h2>
+    </div>
+    <div class="stimmen">
+      <blockquote class="rv"><p>„Besonders schön fand ich, dass sich die Übungen leicht umsetzen und wunderbar in den Alltag integrieren lassen. […] Ich kann das Mentoring zu 100 % weiterempfehlen!“</p><cite>L. K., Teilnehmerin aus meinem Immun-Mentoring</cite></blockquote>
+      <blockquote class="rv"><p>„Es war so viel dabei, was mir vorher nicht bewusst war. Nicole hat mir Zusammenhänge gezeigt, die kein Arzt gesehen hat, und konkrete Wege, die ich selbst gehen kann.“</p><cite>Verena, Unternehmerin und Schneiderin</cite></blockquote>
+    </div>
+  </div></section>
+
+  <!-- Passt das -->
+  <section class="s-weiss" style="padding-top:1rem"><div class="w">
+    <div class="tx rv">
+      <p class="kicker">Ehrlich gesagt</p>
+      <h2>„Passt das überhaupt <span class="it">zu mir?“</span></h2>
+    </div>
+    <div class="passt">
+      <div class="ja rv"><h3><svg class="ico"><use href="#i-check"/></svg>Das passt zu dir</h3><p><span class="am">Alarm aus</span> passt zu dir, wenn du nach außen alles im Griff hast und trotzdem merkst, dass dich der Alltag mehr Kraft kostet als früher. Wenn du schon einiges ausprobiert hast und es im Alltag immer wieder untergeht. Und wenn du gern verstehst, was in deinem Körper passiert, weil du es dann auch umsetzt.</p></div>
+      <div class="nein rv"><h3><svg class="ico"><use href="#i-arrow"/></svg>Eher nichts für dich</h3><p>Es ist eher nichts für dich, wenn du eine schnelle Lösung in Tablettenform oder einen festen Ernährungsplan suchst. Das gilt auch, wenn du dir neben den Calls gerade keine 30 Minuten am Tag für dich freihalten willst.</p></div>
+    </div>
+  </div></section>
+
+  <!-- Preis -->
+  <svg class="wv flip" viewBox="0 0 1440 70" preserveAspectRatio="none" aria-hidden="true" style="background:#fff"><path d="M0 0h1440v28c-180 30-360 42-560 30S520 14 320 22 80 52 0 40Z" fill="#0F1A14"/></svg>
+  <section class="preis dark" id="preis" style="padding-top:3.5rem"><div class="w">
+    <div style="text-align:center" class="rv">
+      <p class="kicker" style="justify-content:center">Dein Platz</p>
+      <h2>Alles, was du in den <span class="it">13 Wochen bekommst</span></h2>
+    </div>
+    <div class="preis-grid">
+      <div class="pk rv">
+        <p class="wm wm-s" aria-label="Alarm aus"><span class="wm-a">Alarm</span><svg class="wm-l" viewBox="0 0 120 40" aria-hidden="true"><path d="M2 22 L14 22 L19 6 L25 36 L31 4 L37 34 L43 14 L49 26 L55 20" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" opacity=".55"/><path d="M55 20 C68 12 78 12 90 20 S108 28 118 20" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round"/></svg><span class="wm-b">aus</span></p>
+        <span class="badge">Frühbucherpreis bis 31.12.2026</span>
+        <div class="pr">999 €<s>1.799 € ab Januar</s></div>
+        <div class="seats"><span class="row" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>Nur fünf Plätze zu diesem Preis</div>
+        <ul>
+          <li><svg class="ico"><use href="#i-check"/></svg>13 Wochen Mentoring in einer Gruppe mit höchstens zehn Frauen</li>
+          <li><svg class="ico"><use href="#i-check"/></svg>Einzelgespräch zum Start und zum Abschluss, je 60 Minuten</li>
+          <li><svg class="ico"><use href="#i-check"/></svg>Sechs Gruppen-Calls à 90 Minuten, dazu Willkommens-Call (60 Minuten) und Check-in</li>
+          <li><svg class="ico"><use href="#i-check"/></svg>Nach der Hälfte der Zeit ein kurzer persönlicher Check-in auf WhatsApp</li>
+          <li><svg class="ico"><use href="#i-check"/></svg>Kurze Meditationen und Körperübungen für die Wochen zwischen den Calls, dazu der 30-Sekunden-Check</li>
+          <li><svg class="ico"><use href="#i-check"/></svg>Die WhatsApp-Gruppe mit meinem Check-in zur Wochenmitte</li>
+        </ul>
+        <div class="wert">
+          <p class="wt">So viel ist das wert</p>
+          <table>
+            <tr><td>Einzelgespräch zum Start, 60 Minuten</td><td>250 €</td></tr>
+            <tr><td>Abschlussgespräch, 60 Minuten</td><td>250 €</td></tr>
+            <tr><td>Acht Gruppen-Calls vom Willkommen bis zum Check-in</td><td>1.600 €</td></tr>
+            <tr><td>WhatsApp-Gruppe, Check-in zur Wochenmitte und dein persönlicher Check-in</td><td>250 €</td></tr>
+            <tr class="sum"><td>Gesamtwert</td><td>2.350 €</td></tr>
+            <tr class="du"><td>Dein Frühbucherpreis bis 31.12.</td><td>999 €</td></tr>
+          </table>
+          <p class="wl-wert">Du stehst auf meiner Warteliste? Dann bekommst du bei deiner Buchung bis Freitag, 18.12., drei Geschenke dazu: das Winter-Paket (348 €), deinen Bonus-Call „Vorsätze, die halten“ (200 €) und deinen KI-Küchen-Coach (49 €), zusammen im Wert von 597 €.</p>
+        </div>
+        <p class="pay">Du kannst auf einmal zahlen oder in zwei Raten zu je <strong>499,50 €</strong>, die zweite Rate zahlst du einen Monat nach deiner Buchung. Wenn du es dir lieber anders einteilen willst, wählst du im Checkout PayPal.</p>
+        <a class="btn btn-m" href="https://nicole-lurz.thrivecart.com/alarm-aus/">Ja, ich nehme mir einen der fünf Plätze</a>
+        <p class="sonder">Du hast schon das Winter-Paket oder das Stoffwechsel-Mentoring bei mir gebucht? Dann schreib mir kurz, bevor du buchst. Für dich habe ich einen Sonderpreis.<br><a href="https://wa.me/491799383238?text=Hallo%20Nicole%2C%20ich%20war%20schon%20bei%20dir%20und%20interessiere%20mich%20f%C3%BCr%20Alarm%20aus" target="_blank" rel="noopener">Ich schreib dir kurz auf WhatsApp</a></p>
+      </div>
+      <div class="boni">
+        <p class="wl-cd" id="wlcd">Geschenk für die Warteliste bis Fr 18.12.</p>
+        <div class="bon wl rv">
+          <div class="pic"><img src="../images/winter-paket/produktbild.jpg" alt="Das Winter-Paket mit Gesundheit.machbar und Stoffwechsel.RESET" loading="lazy" width="1000" height="1000" style="object-fit:contain;padding:.5rem"></div>
+          <div class="body"><span class="lab">Geschenk 1 · Wert 348 €</span><h3>Dein Winter-Paket</h3><p>Damit nutzt du die Zeit bis zum Start schon für dich. Ab dem 27. Dezember bekommst du in Gesundheit.machbar jeden Tag einen kurzen Impuls von mir, im Kursbereich und per WhatsApp. So lernst du einfache Werkzeuge und Routinen kennen, die dir jetzt schon Energie geben. Mit Stoffwechsel.RESET findest du heraus, warum du nach dem Mittagessen müde wirst.</p></div>
+        </div>
+        <div class="bon wl rv">
+          <div class="pic ic"><svg class="ico" aria-hidden="true"><use href="#i-users"/></svg><b>20.01.</b><span>18 Uhr</span></div>
+          <div class="body"><span class="lab">Geschenk 2 · Wert 200 €</span><h3>Dein Bonus-Call „Vorsätze, die halten“</h3><p>Am Mittwoch, 20. Januar, um 18 Uhr schauen wir uns in der Gruppe deine Vorsätze für 2027 an. Du findest heraus, woran es bisher gescheitert ist. Dann gehst du mit deinen ersten Schritten raus, die auch im vollen Alltag halten. Und die anderen Frauen lernst du dabei schon kennen.</p></div>
+        </div>
+        <div class="bon wl rv">
+          <div class="pic"><img src="../images/kuechen-coach-rezept.jpg" alt="Rezeptvorschlag im KI-Küchen-Coach" loading="lazy" width="800" height="1624"></div>
+          <div class="body"><span class="lab">Geschenk 3 · Wert 49 €</span><h3>Dein KI-Küchen-Coach</h3><p>Gesund essen überfordert dich gerade eher, als dass es dir Energie gibt? Dann lass dir von meinem KI-Küchen-Coach Vorschläge machen, die dich satt machen und deinen Blutzucker stabil halten. Du tippst ein, was im Kühlschrank ist, und bekommst drei Gerichte, die zu dem passen, was wir im Mentoring besprechen.</p></div>
+        </div>
+      </div>
+    </div>
+    <p class="warum rv">Denk mal an die Dosen im Schrank, die du nach drei Wochen nicht mehr genommen hast, und an das Wochenende, nach dem dich der Alltag schon am Montag wieder hatte. Hier fängst du bei dem an, was alles andere erst möglich macht, nämlich bei einem Nervensystem, das sich sicher fühlt.</p>
+  </div></section>
+  <svg class="wv" viewBox="0 0 1440 70" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0h1440v28c-180 30-360 42-560 30S520 14 320 22 80 52 0 40Z" fill="#0F1A14"/></svg>
+
+  <!-- Zweifel -->
+  <section id="fragen" style="scroll-margin-top:90px;padding-top:3rem"><div class="w faq">
+    <div class="rv">
+      <p class="kicker">Deine Fragen</p>
+      <h2>„Und wenn ich mir <span class="it">doch nicht sicher bin?“</span></h2>
+      <p>Vielleicht fragst du dich, ob das bei dir überhaupt was bringt, nachdem du schon so viel ausprobiert hast. Oder ob du im Februar überhaupt den Kopf dafür frei hast. Nur steht dieser Zweifel eigentlich zwischen dir und dem, was du dir für die nächsten Jahre wünschst. Aufschieben fühlt sich ja erst mal nach gar nichts an. Das merkt man meistens erst, wenn wieder ein Jahr rum ist und sich nichts verändert hat.</p>
+    </div>
+    <div class="rv">
+      <details><summary>„Ich bin doch gar nicht krank.“</summary><p>Musst du auch nicht sein. Du funktionierst ja, du merkst nur, dass es dich mehr Kraft kostet als früher. Genau da setzen wir an, bevor dein Körper irgendwann die Notbremse zieht.</p></details>
+      <details><summary>„Ich nehme schon Hormone. Passt das trotzdem?“</summary><p>Ja. Deine Hormone nimmst du weiter so, wie du es ärztlich besprochen hast. Wir kümmern uns um das, was die Hormone allein nicht schaffen.</p></details>
+      <details><summary>„Wie viel Zeit muss ich im Alltag einplanen?“</summary><p>Eine freie Stunde im Kalender brauchst du dafür nicht. Neben den Calls sind es etwa 30 Minuten am Tag, verteilt auf kleine Momente, die du sowieso hast, wie den Morgen-Drink, ein paar ruhige Atemzüge vor dem Essen, ein paar Schritte im Tageslicht und den 30-Sekunden-Check vor dem Schlafen.</p></details>
+      <details><summary>„Ich habe eine Diagnose. Ist das trotzdem was für mich?“</summary><p>Ja. Um deine Diagnose kümmert sich weiter deine Ärztin, daran ändern wir nichts. Im Mentoring geht es um dein Nervensystem und um das, was du selbst im Alltag tun kannst. Es begleitet dich in den Wochen zwischen deinen Arztterminen.</p></details>
+      <details><summary>„Ist das eine Therapie?“</summary><p>Nein, <span class="am">Alarm aus</span> ist ein Mentoring. Wenn du gerade in einer akuten Krise steckst, gehört das in ärztliche oder therapeutische Hände. Wenn du gerade in Therapie bist oder schon eine gemacht hast und merkst, dass dein Körper noch nicht hinterherkommt, bist du hier richtig. Das Mentoring läuft dann begleitend.</p></details>
+      <details><summary>„Was ist, wenn ich mal einen Call verpasse?“</summary><p>Dann schaust du dir die Aufzeichnung an und stellst deine Frage in der WhatsApp-Gruppe. Da geht dir nichts verloren.</p></details>
+      <details><summary>„Muss ich in der Gruppe über meine Gesundheit schreiben?“</summary><p>Du schreibst nur, was du teilen möchtest, und die Teilnahme an der Gruppe ist freiwillig. Deine Nummer sehen die anderen Frauen. Deshalb gehören Befunde nicht in die Gruppe, die besprechen wir im Einzelgespräch.</p></details>
+      <details><summary>„Ich war schon im Stoffwechsel-Mentoring. Gibt es für mich etwas?“</summary><p>Ja, für dich gibt es einen Sonderpreis. Schreib mir einfach eine kurze Nachricht und ich schicke ihn dir persönlich.</p></details>
+    </div>
+  </div></section>
+
+  <!-- Schluss -->
+  <section class="schluss dark"><div class="w rv">
+    <p class="wm wm-schluss" aria-label="Alarm aus"><span class="wm-a">Alarm</span><svg class="wm-l" viewBox="0 0 120 40" aria-hidden="true"><path d="M2 22 L14 22 L19 6 L25 36 L31 4 L37 34 L43 14 L49 26 L55 20" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" opacity=".55"/><path d="M55 20 C68 12 78 12 90 20 S108 28 118 20" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round"/></svg><span class="wm-b">aus</span></p>
+    <h2>Du kannst jetzt weitermachen wie bisher. <span class="it">Das kannst du ja.</span></h2>
+    <p>Du hast jahrelang für alle anderen entschieden, was gut für sie ist. Diese Entscheidung ist mal nur für dich. Im Februar starten höchstens zehn Frauen, fünf davon zum Frühbucherpreis. Wenn du beim Lesen öfter gedacht hast „Ja, das bin ich“, dann warte nicht, bis dein Körper die Entscheidung für dich trifft.<span id="wlschluss"> Stehst du auf meiner Warteliste, bekommst du die drei Geschenke nur bis Freitag, 18.12., dazu.</span></p>
+    <p>Und wenn du vorher noch eine Frage hast, schreib mir auf WhatsApp. Dann klären wir das kurz und du entscheidest klar.</p>
+    <div class="ctb c">
+      <a class="btn btn-s" href="https://nicole-lurz.thrivecart.com/alarm-aus/">Ja, jetzt bin ich mal dran</a>
+      <a class="btn btn-g" href="https://wa.me/491799383238?text=Hallo%20Nicole%2C%20ich%20habe%20eine%20Frage%20zu%20Alarm%20aus" target="_blank" rel="noopener"><svg class="ico"><use href="#i-wa"/></svg>Ich kläre vorher noch eine Frage mit Nicole</a>
+    </div>
+    <p class="hinweis">Dieses Mentoring ersetzt keine ärztliche Abklärung.</p>
+  </div></section>
+</main>
+
+<div class="bar" id="bar" aria-hidden="true">
+  <span><b>999 €</b> · nur 5 Plätze<br>bis 31.12.2026</span>
+  <a class="btn btn-s" href="#preis" tabindex="-1">Ja, ich bin dabei</a>
+</div>
+
+<footer class="footer" style="padding:2.5rem 0"><div class="container footer-inner"><p class="footer-copy">© 2026 Nicole Lurz · <a href="/impressum">Impressum</a> · <a href="/datenschutz">Datenschutz</a> · <a href="#" data-nl-consent-open>Cookie-Einstellungen</a></p></div></footer>
+<script>
+(function(){
+  // Sitzplätze im Kreis (10 Plätze, einer markiert)
+  var g=document.getElementById('seats'),ns='http://www.w3.org/2000/svg';
+  for(var i=0;i<10;i++){var a=-Math.PI/2+i*2*Math.PI/10,x=170+128*Math.cos(a),y=170+128*Math.sin(a);
+    var c=document.createElementNS(ns,'circle');c.setAttribute('cx',x);c.setAttribute('cy',y);c.setAttribute('r',i===0?21:15);
+    c.setAttribute('fill',i===0?'#1B4C93':'#7AA890');g.appendChild(c);
+    if(i===0){var t=document.createElementNS(ns,'text');t.setAttribute('x',x);t.setAttribute('y',y+4);t.setAttribute('text-anchor','middle');t.setAttribute('font-family','Inter, sans-serif');t.setAttribute('font-size','12');t.setAttribute('font-weight','600');t.setAttribute('fill','#fff');t.textContent='du';g.appendChild(t);}}
+  // Countdown bis 31.12.2026, 23:59 Uhr deutscher Zeit
+  var wl=new Date('2026-12-18T23:59:59+01:00'),end=new Date('2026-12-31T23:59:59+01:00'),cd=document.getElementById('cd'),at=document.getElementById('annt'),wc=document.getElementById('wlcd');
+  function rest(ms){var d=Math.floor(ms/864e5);return d>=1?'noch '+d+(d===1?' Tag':' Tage'):'nur noch heute'}
+  function tick(){var now=new Date();
+    if(now<wl){at.innerHTML='<b>3 Geschenke für die Warteliste</b><span class="hm"> nur bis Fr 18.12.</span>';cd.textContent=' · '+rest(wl-now);if(wc)wc.textContent='Geschenk für die Warteliste bis Fr 18.12. · '+rest(wl-now);}
+    else{if(wc)wc.style.display='none';var ws=document.getElementById('wlschluss');if(ws)ws.style.display='none';var ms=end-now;cd.textContent=ms>0?' · '+rest(ms):'';}}
+  tick();setInterval(tick,6e4);
+  // Kopf und Handy-Leiste beim Scrollen
+  var hd=document.getElementById('hd'),bar=document.getElementById('bar'),hero=document.querySelector('.hero'),preis=document.getElementById('preis');
+  function upd(){var y=window.scrollY;hd.classList.toggle('sc',y>30);
+    var pt=preis.offsetTop-window.innerHeight*0.6,pb=preis.offsetTop+preis.offsetHeight;
+    var show=y>hero.offsetHeight-200&&!(y>pt&&y<pb);bar.classList.toggle('on',show);bar.setAttribute('aria-hidden',show?'false':'true');bar.querySelector('a').tabIndex=show?0:-1;}
+  window.addEventListener('scroll',upd,{passive:true});upd();
+  // Energie-Topf (aus dem Stoffwechsel-Mentoring)
+  var tw={ruhig:{n:2,i:2,s:4,r:3,t:'Wenn alles ruhig ist, bekommt jeder seinen Teil und es bleibt sogar noch eine Reserve übrig. Bei einem gesunden Körper ist das ungefähr ein Drittel.'},
+    stress:{n:7,i:1.5,s:1.5,r:.2,t:'Im Dauerstress holt sich dein Nervensystem den größten Teil. Für deinen Stoffwechsel bleibt nur noch ein kleiner Rest und die Reserve ist weg.'},
+    entz:{n:2,i:6.5,s:1.5,r:.2,t:'Wenn irgendwo in deinem Körper eine stille Entzündung schwelt, holt sich dein Immunsystem seinen Teil zuerst. Dein Stoffwechsel muss mit dem auskommen, was übrig bleibt.'}};
+  function topf(v){var w=tw[v];if(!document.getElementById('tNerv'))return;
+    document.getElementById('tNerv').style.flexGrow=w.n;document.getElementById('tImmun').style.flexGrow=w.i;document.getElementById('tStoff').style.flexGrow=w.s;
+    var r=document.getElementById('tRes');r.style.flexGrow=w.r;r.textContent=w.r>1?'Reserve':'';document.getElementById('topfText').textContent=w.t;
+    document.querySelectorAll('#topfWahl button').forEach(function(b){var an=b.getAttribute('data-v')===v;b.classList.toggle('an',an);b.classList.toggle('rot',an&&v!=='ruhig');b.setAttribute('aria-pressed',an?'true':'false');});}
+  document.querySelectorAll('#topfWahl button').forEach(function(b){b.addEventListener('click',function(){topf(b.getAttribute('data-v'));});});
+  topf('ruhig');
+  var rg=document.getElementById('stress'),rt=document.getElementById('regler-text');
+  var rtx=['Dein Nervensystem ist ruhig. Aus dem gemeinsamen Topf bleibt genug Energie für dich.','Beide Systeme greifen auf denselben Topf zu. Was dein Nervensystem für den Alarm verbraucht, fehlt woanders.','Dauerstress zieht die Energie ab. Für deine Abwehr und deine Hormone bleibt kaum noch etwas übrig.'];
+  function mtopf(){if(!rg)return;var v=rg.value/100,g=18,n=3+(g-6)*v,im=g-n;
+    ['p-nerven','f-nerven'].forEach(function(id){document.getElementById(id).setAttribute('stroke-width',n.toFixed(1))});
+    ['p-immun','f-immun'].forEach(function(id){document.getElementById(id).setAttribute('stroke-width',im.toFixed(1))});
+    document.getElementById('k-immun').style.opacity=(1-v*.6).toFixed(2);
+    document.querySelector('#k-nerven .m-kreis').setAttribute('stroke-width',(3+v*4).toFixed(1));
+    var t=rtx[v<.34?0:v<.67?1:2];if(rt.textContent!==t)rt.textContent=t;}
+  if(rg){rg.addEventListener('input',mtopf);mtopf();}
+  // sanftes Einblenden; spätestens nach 4 Sekunden ist alles sichtbar
+  var els=document.querySelectorAll('.rv');
+  if('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{rootMargin:'0px 0px -5% 0px',threshold:0.01});
+    els.forEach(function(el){io.observe(el)});
+    setTimeout(function(){els.forEach(function(el){el.classList.add('in')})},4000);
+  } else els.forEach(function(el){el.classList.add('in')});
+})();
+</script>
+</body>
+</html>
