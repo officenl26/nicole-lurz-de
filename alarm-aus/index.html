@@ -223,7 +223,7 @@
   .pk::after{content:"";position:absolute;right:-60px;top:-60px;width:180px;height:180px;border-radius:50%;background:rgba(122,168,144,.25);pointer-events:none}
   .pk .badge{display:inline-block;background:var(--marine);color:#fff;font-size:.76rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;border-radius:999px;padding:.45rem .95rem;margin-bottom:1.1rem;position:relative;z-index:1}
   .pk .pr{font-family:'Spectral',serif;font-weight:500;font-size:clamp(3rem,7vw,3.8rem);color:var(--wald);line-height:1;position:relative;z-index:1}
-  .pk .pr s{font-family:'Inter',sans-serif;font-size:1.05rem;font-weight:500;color:var(--oliv);margin-left:.6rem;text-decoration-thickness:1.5px}
+  .pk .pr .reg{font-family:'Inter',sans-serif;font-size:1.05rem;font-weight:500;color:var(--oliv);margin-left:.6rem}
   .seats{display:flex;align-items:center;gap:.7rem;margin:1rem 0 1.4rem;font-size:.92rem;color:var(--oliv)}
   .seats .row{display:flex;gap:5px}
   .seats i{width:16px;height:16px;border-radius:50%;background:var(--marine);display:inline-block}
@@ -347,7 +347,7 @@
     .cards li{display:flex;gap:.9rem;align-items:flex-start;padding:1.1rem}
     .cards li .bub{margin:0;flex:none;width:42px;height:42px}
     .pk{padding:2rem 1.3rem}
-    .pk .pr s{display:block;margin:.5rem 0 0}
+    .pk .pr .reg{display:block;margin:.5rem 0 0}
     .bon{grid-template-columns:1fr}
     .bon .pic{height:190px;min-height:0}
     .facts li{min-width:0}
@@ -891,7 +891,7 @@
       <div class="pk rv">
         <p class="wm wm-s" aria-label="Alarm aus"><span class="wm-a">Alarm</span><svg class="wm-l" viewBox="0 0 120 40" aria-hidden="true"><path d="M2 22 L14 22 L19 6 L25 36 L31 4 L37 34 L43 14 L49 26 L55 20" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" opacity=".55"/><path d="M55 20 C68 12 78 12 90 20 S108 28 118 20" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round"/></svg><span class="wm-b">aus</span></p>
         <span class="badge">Frühbucherpreis bis 31.12.2026</span>
-        <div class="pr">999 €<s>1.799 € ab Januar</s></div>
+        <div class="pr">999 €<span class="reg">regulär 1.799 €</span></div>
         <div class="seats"><span class="row" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>Nur fünf Plätze zu diesem Preis</div>
         <ul>
           <li><svg class="ico"><use href="#i-check"/></svg>13 Wochen Mentoring in einer Gruppe mit höchstens zehn Frauen</li>
