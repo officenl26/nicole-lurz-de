@@ -11,7 +11,8 @@
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/premium.css">
 <style>
-  /* Danke-Seite Winter-Paket, Weiterleitung aus ThriveCart (winter-edition). Farben aus design.md.
+  /* Danke-Seite nach dem Kauf Gesundheit.machbar (49 €, RESET 100 € per Häkchen), Weiterleitung aus ThriveCart (winter-edition). Umbau 18.12.2026. Farben aus design.md.
+     Ab 27.12. zeigt die Seite für Nachzüglerinnen einen anderen Einstiegssatz (data-vor / data-nach).
      WhatsApp-Link: in WA_LINK unten eintragen. Solange er leer ist, zeigt die Seite einen Hinweis statt des Buttons. */
   :root{--wald:#0F1A14;--dunkel:#1F2D24;--oliv:#3D5A2E;--salbei:#7AA890;--hell:#A8BAB0;--weiss:#E8F0E8;--marine:#1B4C93}
   body{background:var(--weiss);color:var(--dunkel);font-family:'Inter',sans-serif}
@@ -39,27 +40,29 @@
   .gruss{margin-top:2rem}
   .gruss .it{font-size:1.5rem}
   @media (max-width:480px){main{padding:7rem 1.1rem 3rem}ol li{padding:1.1rem 1rem 1.1rem 3.5rem}ol li:before{left:.9rem}}
+  .nl-bild img{display:block;height:62px;width:auto}
+  @media (max-width:480px){.nl-bild img{height:54px}}
 </style>
 <script defer src="/js/nl-consent.js"></script>
 <script data-goatcounter="https://nicolelurz.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </head>
 <body>
-<header class="nav nav-danke" id="nav"><div class="nav-inner"><a href="/" class="nav-logo"><span class="lf">Nicole</span><span class="ll">Lurz</span></a></div></header>
+<header class="nav nav-danke" id="nav"><div class="nav-inner"><a href="/" class="nav-logo nl-bild"><img src="/images/logo-mentoring.png" alt="Nicole Lurz, Mentoring Gesundheit und Business" width="340" height="100"></a></div></header>
 <main>
-  <p class="kicker">Das Winter-Paket</p>
+  <p class="kicker">Gesundheit.machbar</p>
   <h1>Geschafft, du bist <span class="it">dabei</span>.</h1>
-  <p>Schön, dass du dir die zehn Tage zwischen den Jahren nimmst. Stoffwechsel.RESET kannst du sofort öffnen, die erste Mission von Gesundheit.machbar wartet am 27.12. auf dich.</p>
-  <img class="bild" src="/images/winter-paket/produktbild.jpg" width="1000" height="1000" alt="Das Winter-Paket: Gesundheit.machbar und Stoffwechsel.RESET mit Nicole Lurz">
+  <p>Schön, dass du dir die zehn Tage zwischen den Jahren nimmst. <span data-vor>Am 27.12. öffnet sich im Kursbereich deine erste Routine.</span><span data-nach hidden>Die zehn Tage laufen schon, im Kursbereich wartet deine erste Routine auf dich und die verpassten Tage holst du einfach nach.</span></p>
+  <img class="bild" src="/images/winter-paket/produktbild-gm.jpg" width="1000" height="1000" alt="Gesundheit.machbar mit den 10 Routinen und dem täglichen Impuls von Nicole Lurz in der WhatsApp-Gruppe">
 
   <h2>So geht es weiter</h2>
   <ol>
     <li>In den nächsten Minuten bekommst du eine Mail mit deinen Zugangsdaten. Wenn sie nicht gleich da ist, schau bitte auch im Spam-Ordner nach.</li>
-    <li>Komm jetzt schon in die WhatsApp-Gruppe, dann bist du am 27.12. gleich dabei, wenn mein erster Impuls kommt.
+    <li>Komm jetzt in die WhatsApp-Gruppe, da bekommst du jeden Morgen einen Impuls von mir.
       <br><a class="btn" id="wa-btn" href="#" target="_blank" rel="noopener" hidden>Ja, ich komme in die Gruppe</a>
       <span class="wa-fehlt" id="wa-fehlt" hidden><br>Den Link zur Gruppe schicke ich dir vor dem Start per Mail.</span>
       <p class="klein">Deine Nummer ist in der Gruppe für die anderen Teilnehmerinnen sichtbar.</p>
     </li>
-    <li>Schau ruhig schon in Stoffwechsel.RESET rein, dann kennst du dich im Mitgliederbereich aus, bevor die Missionen starten.</li>
+    <li>Wenn du Stoffwechsel.RESET dazugenommen hast, ist der Kurs schon für dich offen. Bis 31.01. kocht dann auch mein KI-Küchen-Coach mit dir.</li>
   </ol>
 
   <p>Wenn etwas nicht klappt, schreib mir an <a href="mailto:hello@nicole-lurz.com">hello@nicole-lurz.com</a>.</p>
@@ -71,6 +74,10 @@
   var WA_LINK = "https://chat.whatsapp.com/C1zK97Ah0wz5zzwB4jRC5u";
   if (WA_LINK) { var b = document.getElementById('wa-btn'); b.href = WA_LINK; b.hidden = false; }
   else { document.getElementById('wa-fehlt').hidden = false; }
+  // Nachzüglerinnen ab 27.12.: anderer Einstiegssatz
+  if (Date.now() >= Date.parse('2026-12-27T00:00:00+01:00') || location.search.indexOf('nach')>-1) {
+    document.querySelector('[data-vor]').hidden = true; document.querySelector('[data-nach]').hidden = false;
+  }
 </script>
 </body>
 </html>

@@ -5,8 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#E8F0E8">
 <meta name="robots" content="noindex">
-<title>Das Winter-Paket · Nicole Lurz</title>
-<meta name="description" content="Zwei Kurse in einem Paket: Gesundheit.machbar mit 10 einfachen Routinen zwischen den Jahren und Stoffwechsel.RESET, sofort offen. Black Friday bis 30.11. für 97 €.">
+<title>Gesundheit.machbar zwischen den Jahren · Nicole Lurz</title>
+<meta name="description" content="Gesundheit.machbar: 10 einfache Routinen zwischen den Jahren, höchstens 15 Minuten am Tag, mit täglichem Impuls in der WhatsApp-Gruppe. 49 € bis 29.12., Stoffwechsel.RESET per Häkchen für 100 € dazu.">
 <link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="/favicon-180.png">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
@@ -14,7 +14,7 @@
 <style>
   /* Landingpage Winter-Paket (Gesundheit.machbar plus Stoffwechsel.RESET), Black Friday 27.-30.11.2026 und Weihnachtsfenster 21.-23.12.2026.
      Aufbau nach der Warteliste-Nervensystem-Seite. Farben nur aus design.md, Bernstein als Stoffwechsel-Akzent wie auf /stoffwechsel-mentoring/.
-     Verkaufsphasen steuert das Skript unten (Datum Europe/Berlin), zum Testen ?phase=97, ?phase=zu, ?phase=149, ?phase=ende. */
+     Verkaufsphasen steuert das Skript unten (Datum Europe/Berlin), zum Testen ?phase=offen, ?phase=ende. Umbau 18.12.2026: Gesundheit.machbar 49 € als Hauptprodukt, RESET 100 € als Order Bump, Verkauf sofort bis 23.12., danach automatisch Nachzüglerinnen-Frist 24.-29.12. (Nicole 18.12.), Test ?phase=spaet */
   :root{--wald:#0F1A14;--dunkel:#1F2D24;--oliv:#3D5A2E;--salbei:#7AA890;--salbei2:#95C0A8;--hell:#A8BAB0;--weiss:#E8F0E8;--fliess:#CDD9CF;--marine:#1B4C93;--bernstein:#E3A85C}
   html{scroll-behavior:smooth}
   body{background:var(--weiss);color:var(--dunkel);font-family:'Inter',sans-serif}
@@ -219,8 +219,8 @@
 </head>
 <body>
 <header class="nav nav-danke" id="nav">
-  <div class="bnr" data-ph="97 149">
-    <span data-ph="97">Black Friday · beide Kurse für 97&nbsp;€</span><span data-ph="149" hidden>Nur bis Mittwoch · beide Kurse für 149&nbsp;€</span>
+  <div class="bnr" data-ph="offen">
+    <span>Nur bis <span data-frist>Mittwoch, 23.12.</span> · Gesundheit.machbar für 49&nbsp;€</span>
     <span class="cd" aria-label="verbleibende Zeit"><b data-cd-t>0</b>&nbsp;T <b data-cd-h>00</b>&nbsp;Std <b data-cd-m>00</b>&nbsp;Min <b data-cd-s>00</b>&nbsp;Sek</span>
   </div>
   <div class="nav-inner"><a href="/" class="nav-logo"><span class="lf">Nicole</span><span class="ll">Lurz</span></a></div>
@@ -228,35 +228,35 @@
 <main>
   <section class="ah"><div class="w ah-grid">
     <div>
-      <p class="kicker">Zwei Kurse in einem Paket</p>
+      <p class="kicker">Zwischen den Jahren · 27.12. bis 05.01.</p>
       <h1>Bei dir dauert die Wintermüdigkeit <span class="it">365&nbsp;Tage</span>?</h1>
-      <p class="sub">Mit Gesundheit.machbar lernst du zwischen den Jahren 10 einfache Routinen kennen, die deine Energie und Leistungsfähigkeit spürbar verändern können. Mit Stoffwechsel.RESET gehst du dann noch mal in die Tiefe und findest heraus, warum dein Stoffwechsel so langsam geworden ist und was du dagegen tun kannst.</p>
-      <p class="pz" data-ph="97"><b>97&nbsp;€ für beide Kurse,</b> nur bis Montag, 30.11., um 23:59 Uhr. <span class="pz-e">Einzeln kosten sie 49&nbsp;€ und 299&nbsp;€.</span></p>
-      <p class="pz" data-ph="149" hidden><b>149&nbsp;€ für beide Kurse,</b> nur bis Mittwoch, 23.12., um 23:59 Uhr. <span class="pz-e">Einzeln kosten sie 49&nbsp;€ und 299&nbsp;€.</span></p>
-      <a class="btn btn-m" href="#paket" data-ph="97 149"><span data-ph="97">Ja, ich nehme beide Kurse für 97&nbsp;€</span><span data-ph="149" hidden>Ja, ich nehme beide Kurse für 149&nbsp;€</span></a>
-      <p class="preis-hinweis" data-ph="97 149">RESET ist sofort offen, die zehn Tage starten am 27.12.</p>
-      <p class="preis-hinweis" data-ph="zu ende" hidden>Das Paket ist gerade geschlossen.</p>
+      <p class="sub">Mit Gesundheit.machbar lernst du zwischen den Jahren 10 einfache Routinen kennen, die deine Energie und Leistungsfähigkeit spürbar verändern können. Du brauchst dafür höchstens 15 Minuten am Tag und bekommst jeden Morgen einen Impuls von mir persönlich in der WhatsApp-Gruppe. Das gibt es nur in dieser Runde.</p>
+      <p class="pz" data-ph="offen"><b>49&nbsp;€ für die zehn Tage,</b> nur bis <span data-frist>Mittwoch, 23.12.</span>, um 23:59 Uhr.</p>
+      <p class="preis-hinweis" data-spaet hidden>Du steigst später ein? Die verpassten Routinen holst du einfach nach.</p>
+      <a class="btn btn-m" href="#paket" data-ph="offen">Ja, ich bin ab 27.12. dabei</a>
+      <p class="preis-hinweis" data-ph="offen">Im Warenkorb kannst du mit einem Häkchen meinen Stoffwechsel-Kurs RESET für 100&nbsp;€ dazunehmen.</p>
+      <p class="preis-hinweis" data-ph="ende" hidden>Die Anmeldung ist geschlossen, die zehn Tage laufen schon.</p>
     </div>
-    <img class="pbild" src="/images/winter-paket/produktbild.jpg" width="1000" height="1000" alt="Das Winter-Paket: Gesundheit.machbar auf dem Handy und Stoffwechsel.RESET auf dem Laptop, daneben Nicole Lurz">
+    <img class="pbild" src="/images/winter-paket/produktbild-gm.jpg" width="1000" height="1000" alt="Gesundheit.machbar mit den 10 Routinen vom 27.12. bis 05.01. und jedem Morgen einem Impuls von Nicole Lurz in der WhatsApp-Gruppe, darunter Stoffwechsel.RESET mit Häkchen im Warenkorb dazu">
   </div></section>
 
   <section class="zk"><div class="w">
     <h2>Erst ausprobieren, dann <span class="it">verstehen</span>.</h2>
-    <p class="zk-lead">Im Paket stecken zwei Kurse. Du fängst mit dem kleinen an, auch wenn der große schon offen ist. In den zehn Tagen merkst du nämlich, was bei dir wirkt, und dann verstehst du es in RESET viel leichter.</p>
+    <p class="zk-lead">Du fängst mit den zehn Tagen an, weil du da merkst, was bei dir wirkt. Wenn du danach verstehen willst, was dabei in deinem Körper passiert, nimmst du im Warenkorb Stoffwechsel.RESET dazu.</p>
     <div class="zk-g">
       <div class="zk-k">
-        <p class="tag">Kurs 1 · 27.12. bis 05.01.</p>
+        <p class="tag">Dein Start · 27.12. bis 05.01.</p>
         <h3>Gesundheit.machbar</h3>
-        <p>10 einfache Routinen zwischen den Jahren, vom Trinken am Morgen bis zum Licht am Abend. Im Kursbereich öffnet sich jeden Morgen ein neues Türchen mit einem kurzen Tagesimpuls. Nur in dieser Runde gibt es dazu eine WhatsApp-Gruppe, in der ich dir jeden Morgen einen Anstoß schicke. Du brauchst höchstens 15 Minuten am Tag und am 5. Januar weißt du, welche Routinen du in den Januar mitnimmst.</p>
+        <p>10 einfache Routinen zwischen den Jahren, vom Trinken am Morgen bis zum Licht am Abend. Im Kursbereich öffnet sich jeden Morgen ein neues Türchen mit einem kurzen Tagesimpuls. Nur in dieser Runde bekommst du dazu jeden Morgen einen Impuls von mir persönlich in der WhatsApp-Gruppe. Du brauchst höchstens 15 Minuten am Tag und am 5. Januar weißt du, welche Routinen du in den Januar mitnimmst.</p>
       </div>
       <div class="zk-k zk-r">
-        <p class="tag">Kurs 2 · sofort offen</p>
+        <p class="tag">Mit Häkchen im Warenkorb · sofort offen</p>
         <h3>Stoffwechsel.RESET</h3>
         <p>Mein großer Stoffwechsel-Kurs mit fünf Modulen. Hier findest du heraus, warum du nach dem Mittagessen müde wirst und warum sich in den Wechseljahren Gewicht am Bauch sammelt. Und du verstehst, was Blutzucker und Hormone damit zu tun haben. Du arbeitest ihn ab Januar in deinem Tempo durch.</p>
       </div>
     </div>
-    <p class="plus">Dazu bis 31.01. mein KI-Küchen-Coach</p>
-    <p class="wert" data-ph="97 149">Einzeln kosten die beiden Kurse 49&nbsp;€ und 299&nbsp;€. Im Paket bekommst du beide <span data-ph="97">für 97&nbsp;€.</span><span data-ph="149" hidden>für 149&nbsp;€.</span></p>
+    <p class="plus">Mit RESET dazu bis 31.01. mein KI-Küchen-Coach</p>
+    <p class="wert" data-ph="offen">Einzeln kostet RESET 299&nbsp;€, mit dem Häkchen im Warenkorb 100&nbsp;€.</p>
   </div></section>
 
   <section class="sz"><div class="w sz-in">
@@ -269,7 +269,7 @@
 
   <section class="mi"><div class="w">
     <div class="head">
-      <p class="kicker">Kurs 1 · Gesundheit.machbar</p>
+      <p class="kicker">Gesundheit.machbar</p>
       <h2>10 Tage, jeden Tag eine einfache Routine</h2>
       <p>Jeden Morgen öffnet sich im Kursbereich ein neues Türchen mit einem kurzen Tagesimpuls und einer Aufgabe. Meistens ist es eine Beobachtung, du schaust zum Beispiel, wie viel du wirklich trinkst. Wenn an Silvester was anderes ansteht, holst du die Routine einfach am nächsten Tag nach.</p>
     </div>
@@ -286,15 +286,15 @@
       <div class="m"><div class="dt">05.01.</div><div><b>Abschluss</b><p>Zurückschauen, was sich verändert hat, und drei Dinge für den Januar auswählen.</p></div></div>
     </div>
     <button class="mehr" type="button" id="mehr" aria-controls="ml" aria-expanded="false">Alle Routinen mit Beschreibung zeigen</button>
-    <p class="wa">Nur in dieser Runde gibt es zum Kurs eine WhatsApp-Gruppe. Da schicke ich dir jeden Morgen einen kurzen Anstoß, damit du dranbleibst, auch wenn das Haus voll ist. Dort kannst du mir deine Fragen stellen und du siehst, wie es den anderen Frauen geht.</p>
+    <p class="wa">Nur in dieser Runde gibt es zum Kurs eine WhatsApp-Gruppe. Da bekommst du jeden Morgen einen Impuls von mir persönlich, damit du dranbleibst, auch wenn das Haus voll ist. Dort kannst du mir deine Fragen stellen und du siehst, wie es den anderen Frauen geht.</p>
     <p class="erg">Am 5. Januar weißt du, wo du stehst, und hast drei kleine Dinge gefunden, die du mit in den Januar nimmst.</p>
     <blockquote class="stimme"><p class="kicker">Kundenstimme</p>„Am Anfang war ich müde, erschöpft, unruhig. Ich wollte was verändern, aber wusste nicht wie.“<cite><i>LM</i><span>L. M., 38 Jahre<small>über meine Begleitung</small></span></cite></blockquote>
   </div></section>
 
   <section class="rs"><div class="w"><div class="rs-box">
-    <p class="kicker">Kurs 2 · Stoffwechsel.RESET</p>
+    <p class="kicker">Mit einem Häkchen dazu · Stoffwechsel.RESET</p>
     <h2>Und im Januar verstehst du, <span class="it">warum</span> es wirkt.</h2>
-    <p>In den zehn Tagen merkst du, was dir guttut. In RESET verstehst du, was dabei in deinem Körper passiert. Und ab da kannst du selbst einschätzen, was du gerade brauchst, statt der nächsten Diät hinterherzulaufen.</p>
+    <p>In den zehn Tagen merkst du, was dir guttut. In RESET verstehst du, was dabei in deinem Körper passiert. Und ab da kannst du selbst einschätzen, was du gerade brauchst, statt der nächsten Diät hinterherzulaufen. Ein Modul geht um die Hormone in den Wechseljahren, alles andere gilt für jeden Stoffwechsel, egal wie alt du bist.</p>
     <div class="szene">Du isst mittags einen Salat mit Vollkornbrot, eigentlich gesund, und um drei kommst du an den Keksen im Büro nicht vorbei. In RESET siehst du, was da mit deinem Blutzucker und deinem Insulin passiert. Und du weißt, an welchen zwei Stellschrauben du drehen kannst, an der Reihenfolge auf deinem Teller und an ein paar Minuten Bewegung vor dem Essen.</div>
     <h3>Das nimmst du aus RESET mit</h3>
     <ul class="mit">
@@ -325,9 +325,9 @@
   <section class="vg"><div class="w">
     <h2>So gehst du vor</h2>
     <ol class="zs">
-      <li><span class="wann">Heute</span><p>Du buchst und bekommst sofort deine Zugangsdaten. Schau ruhig schon in RESET rein, das Willkommensmodul zeigt dir, wie alles aufgebaut ist.</p></li>
+      <li><span class="wann">Heute</span><p>Du buchst und bekommst sofort deine Zugangsdaten und den Link zur WhatsApp-Gruppe. Wenn du RESET dazugenommen hast, kannst du schon reinschauen.</p></li>
       <li><span class="wann">27.12. bis 05.01.</span><p>Gesundheit.machbar. Jeden Tag öffnet sich im Kurs ein Türchen und jeden Morgen gibt es meinen Impuls in der Gruppe.</p></li>
-      <li><span class="wann">Ab 6. Januar</span><p>Du gehst RESET Modul für Modul in deinem Tempo durch und bis 31.01. kocht der KI-Küchen-Coach mit dir.</p></li>
+      <li><span class="wann">Ab 6. Januar</span><p>Wenn du RESET dabei hast, gehst du ihn Modul für Modul in deinem Tempo durch und bis 31.01. kocht der KI-Küchen-Coach mit dir.</p></li>
     </ol>
   </div></section>
 
@@ -343,36 +343,27 @@
   </div></div></section>
 
   <section class="pk" id="paket"><div class="w"><div class="pk-box">
-    <p class="kicker pk-k" data-ph="97">Black Friday bis Montag, 23:59 Uhr</p>
-    <p class="kicker pk-k" data-ph="149" hidden>Nur bis Mittwoch, 23:59 Uhr</p>
-    <h2>Das Winter-Paket mit zwei Kursen</h2>
+    <p class="kicker pk-k" data-ph="offen">Nur bis <span data-frist>Mittwoch, 23.12.</span>, 23:59 Uhr</p>
+    <h2>Gesundheit.machbar zwischen den Jahren</h2>
     <ul>
-      <li>Gesundheit.machbar mit 10 einfachen Routinen, Start am 27.12.</li>
-      <li>Als Extra nur in dieser Runde jeden Morgen ein Impuls von mir in der WhatsApp-Gruppe</li>
-      <li>Stoffwechsel.RESET mit fünf Modulen, sofort offen</li>
-      <li>KI-Küchen-Coach bis 31.01.2027</li>
-      <li>Zugang zu beiden Kursen mindestens 12 Monate</li>
+      <li>10 einfache Routinen im Kursbereich, Start am 27.12.</li>
+      <li>Jeden Morgen ein Impuls von mir persönlich in der WhatsApp-Gruppe, nur in dieser Runde</li>
+      <li>Höchstens 15 Minuten am Tag, verpasste Tage holst du nach</li>
+      <li>Zugang mindestens 12 Monate</li>
     </ul>
-    <div data-ph="97">
-      <p class="einzeln">Einzeln 49&nbsp;€ und 299&nbsp;€</p>
-      <div class="preis">97&nbsp;€ <small>für beide Kurse</small></div>
-      <p class="frist">Ab Dienstag ist das Paket zu. Kurz vor Weihnachten öffne ich es noch einmal für drei Tage, dann für 149&nbsp;€.</p>
+    <div data-ph="offen">
+      <div class="preis">49&nbsp;€ <small>für die zehn Tage</small></div>
+      <p class="frist">Mit einem Häkchen im Warenkorb bekommst du Stoffwechsel.RESET mit fünf Modulen und den KI-Küchen-Coach bis 31.01. für 100&nbsp;€ dazu. RESET ist sofort offen, die zehn Tage starten am 27.12.</p>
     </div>
-    <div data-ph="149" hidden>
-      <p class="einzeln">Einzeln 49&nbsp;€ und 299&nbsp;€</p>
-      <div class="preis">149&nbsp;€ <small>für beide Kurse</small></div>
-      <p class="frist">Bis Mittwoch, 23.12., um 23:59 Uhr kannst du das Paket noch buchen. Am 27.12. geht es los.</p>
-    </div>
-    <p class="cd cd-box" data-ph="97 149">Noch <b data-cd-t>0</b>&nbsp;T <b data-cd-h>00</b>&nbsp;Std <b data-cd-m>00</b>&nbsp;Min <b data-cd-s>00</b>&nbsp;Sek</p>
-    <!-- ThriveCart-Checkout Winter-Paket (Nicole, 24.11.2026) -->
-    <a class="btn" id="kauf" href="https://nicole-lurz.thrivecart.com/winter-edition/" data-ph="97 149"><span data-ph="97">Ja, ich nehme beide Kurse für 97&nbsp;€</span><span data-ph="149" hidden>Ja, ich nehme beide Kurse für 149&nbsp;€</span></a>
-    <div class="zu" data-ph="zu" hidden>Das Winter-Paket ist gerade geschlossen. Kurz vor Weihnachten, vom 21. bis 23.12., öffne ich es noch einmal für drei Tage. Wenn du das nicht verpassen willst, trag dich in meinen <a href="/selbsttest/">Newsletter</a> ein.</div>
-    <div class="zu" data-ph="ende" hidden>Das Winter-Paket ist geschlossen. Die zehn Tage laufen gerade, ich wünsche allen Frauen in der Gruppe einen guten Start ins neue Jahr.</div>
+    <p class="cd cd-box" data-ph="offen">Noch <b data-cd-t>0</b>&nbsp;T <b data-cd-h>00</b>&nbsp;Std <b data-cd-m>00</b>&nbsp;Min <b data-cd-s>00</b>&nbsp;Sek</p>
+    <!-- ThriveCart-Checkout: Gesundheit.machbar 49 € mit Order Bump RESET 100 €. LINK NOCH OFFEN, zeigt vorerst auf das alte Winter-Paket. -->
+    <a class="btn" id="kauf" href="https://nicole-lurz.thrivecart.com/winter-edition/" data-ph="offen">Ja, ich bin ab 27.12. dabei</a>
+    <div class="zu" data-ph="ende" hidden>Die Anmeldung ist geschlossen. Die zehn Tage laufen gerade, ich wünsche allen Frauen in der Gruppe einen guten Start ins neue Jahr.</div>
   </div></div></section>
 
   <section class="ew"><div class="w"><div class="in">
     <h2>Was dir vielleicht noch durch den Kopf geht</h2>
-    <div class="ew-e"><h3>„Ich hab schon so viele Kurse gekauft, die nie fertig geworden sind.“</h3><p>Deshalb fängst du mit dem kleinen an. Du hast zehn Tage mit höchstens 15 Minuten und jeden Morgen kommt mein Anstoß in die Gruppe, du musst dich also nicht allein aufraffen.</p></div>
+    <div class="ew-e"><h3>„Ich hab schon so viele Kurse gekauft, die nie fertig geworden sind.“</h3><p>Deshalb fängst du mit etwas Kleinem an. Du hast zehn Tage mit höchstens 15 Minuten und jeden Morgen kommt mein Anstoß in die Gruppe, du musst dich also nicht allein aufraffen.</p></div>
     <div class="ew-e"><h3>„Zwischen den Jahren ist bei uns das Haus voll.“</h3><p>Die meisten Routinen sind Beobachtungen, die nebenbei laufen. Und wenn ein Tag nicht passt, holst du die Routine einfach am nächsten Tag nach.</p></div>
   </div></div></section>
 
@@ -381,18 +372,18 @@
     <div><p class="kicker">Kurz zu mir</p><p>Ich bin Nicole, seit 2012 Heilpraktikerin und zertifizierte Mentorin für Regenerationsmedizin. Ich habe mehr als 1.500 Frauen begleitet und sehe immer wieder, dass es die einfachen Dinge im Alltag sind, die etwas verändern, wenn man sie wirklich macht. Aus genau diesen Dingen sind die 10 Routinen entstanden.</p><img class="zert" src="/images/winter-paket/zertifikat.png" width="320" height="320" alt="Zertifikat Chronisch Gesund Mentor, Institut für Regenerationsmedizin" loading="lazy"></div>
   </div></div></section>
 
-  <section class="schluss" data-ph="97 149"><div class="w">
-    <p class="kicker" data-ph="97">Bis Montag, 23:59 Uhr</p><p class="kicker" data-ph="149" hidden>Bis Mittwoch, 23:59 Uhr</p>
-    <h2>Zwei Kurse für <span data-ph="97">97&nbsp;€</span><span data-ph="149" hidden>149&nbsp;€</span></h2>
+  <section class="schluss" data-ph="offen"><div class="w">
+    <p class="kicker">Bis <span data-frist>Mittwoch, 23.12.</span>, 23:59 Uhr</p>
+    <h2>Zehn Tage für 49&nbsp;€</h2>
     <p class="cd cd-box">Noch <b data-cd-t>0</b>&nbsp;T <b data-cd-h>00</b>&nbsp;Std <b data-cd-m>00</b>&nbsp;Min <b data-cd-s>00</b>&nbsp;Sek</p>
-    <a class="btn btn-m" href="https://nicole-lurz.thrivecart.com/winter-edition/"><span data-ph="97">Ja, ich nehme beide Kurse für 97&nbsp;€</span><span data-ph="149" hidden>Ja, ich nehme beide Kurse für 149&nbsp;€</span></a>
+    <a class="btn btn-m" href="https://nicole-lurz.thrivecart.com/winter-edition/">Ja, ich bin ab 27.12. dabei</a>
   </div></section>
 
   <p class="fine">Die Inhalte sind Gesundheitsbildung und ersetzen keine ärztliche oder heilpraktische Behandlung. Wenn du Medikamente nimmst, zum Beispiel gegen Bluthochdruck, sprich Veränderungen bei Ernährung und Nahrungsergänzung vorher mit deiner Ärztin oder deinem Arzt ab. Die WhatsApp-Gruppe ist freiwillig. Deine Nummer ist dort für die anderen Teilnehmerinnen sichtbar, bitte stell keine Befunde oder Laborwerte in die Gruppe.</p>
 </main>
-<div class="leiste" id="leiste" data-ph="97 149">
-  <div class="l-t"><span class="l-d">Black Friday · beide Kurse für </span><b><span data-ph="97">97&nbsp;€</span><span data-ph="149" hidden>149&nbsp;€</span></b> <br>noch <span data-cd-kurz>0 T 00 Std</span></div>
-  <a class="btn btn-m" href="https://nicole-lurz.thrivecart.com/winter-edition/">Ja, <span class="l-d">ich nehme </span>beide Kurse</a>
+<div class="leiste" id="leiste" data-ph="offen">
+  <div class="l-t"><span class="l-d">Gesundheit.machbar · zehn Tage für </span><b>49&nbsp;€</b> <br>noch <span data-cd-kurz>0 T 00 Std</span></div>
+  <a class="btn btn-m" href="https://nicole-lurz.thrivecart.com/winter-edition/">Ja, ich bin <span class="l-d">ab 27.12. </span>dabei</a>
 </div>
 <footer class="footer" style="padding:2.5rem 0"><div class="container footer-inner"><p class="footer-copy">© 2026 Nicole Lurz · <a href="/impressum">Impressum</a> · <a href="/datenschutz">Datenschutz</a> · <a href="#" data-nl-consent-open>Cookie-Einstellungen</a></p></div></footer>
 <script>
@@ -400,17 +391,21 @@
   // Verkaufsphasen (Zeiten in deutscher Winterzeit, UTC+1)
   var t=Date.now(), ph;
   var Q=new URLSearchParams(location.search).get('phase');
-  if(Q){ph=Q;}
-  else if(t<Date.parse('2026-12-01T00:00:00+01:00')){ph='97';}
-  else if(t<Date.parse('2026-12-21T00:00:00+01:00')){ph='zu';}
-  else if(t<Date.parse('2026-12-24T00:00:00+01:00')){ph='149';}
+  if(Q){ph = Q==='spaet' ? 'offen' : Q;}
+  else if(t<Date.parse('2026-12-30T00:00:00+01:00')){ph='offen';}
   else{ph='ende';}
   document.querySelectorAll('[data-ph]').forEach(function(el){
     el.hidden = el.getAttribute('data-ph').split(' ').indexOf(ph)===-1;
   });
 
   // Countdown bis zum Ende der jeweiligen Phase
-  var ziel = ph==='97' ? Date.parse('2026-12-01T00:00:00+01:00') : ph==='149' ? Date.parse('2026-12-24T00:00:00+01:00') : 0;
+  // Zwei Fristen: bis 23.12. regulär, vom 24. bis 29.12. für Nachzüglerinnen
+  var spaet = ph==='offen' && (Q==='spaet' || t>=Date.parse('2026-12-24T00:00:00+01:00'));
+  if(spaet){
+    document.querySelectorAll('[data-frist]').forEach(function(el){el.textContent='Dienstag, 29.12.';});
+    document.querySelectorAll('[data-spaet]').forEach(function(el){el.hidden=false;});
+  }
+  var ziel = ph==='offen' ? Date.parse(spaet ? '2026-12-30T00:00:00+01:00' : '2026-12-24T00:00:00+01:00') : 0;
   function zz(n){return (n<10?'0':'')+n;}
   function tick(){
     if(!ziel) return;
